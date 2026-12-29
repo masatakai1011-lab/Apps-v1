@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:31+09:00",
+ "updated": "2026-12-29T17:04+09:00",
  "items": [
   {
    "name": "米ドル/円",
@@ -13,34 +13,34 @@
      "name": "ドル指数",
      "code": "DX-Y.NYB",
      "symbol": "DX-Y.NYB",
-     "price": 106.445,
-     "change": 0.04499847412108693,
-     "changePercent": 0.04229179837947867
+     "price": 106.458,
+     "change": 0.05799847412109216,
+     "changePercent": 0.054509843317046947
     },
     {
      "name": "ユーロ/円",
      "code": "EURJPY",
      "symbol": "EURJPY=X",
-     "price": 173.596,
-     "change": 0.37700585937500364,
-     "changePercent": 0.21764695104333512
+     "price": 173.446,
+     "change": 0.22700585937499795,
+     "changePercent": 0.1310513667979777
     },
     {
      "name": "英ポンド/円",
      "code": "GBPJPY",
      "symbol": "GBPJPY=X",
-     "price": 207.792,
-     "change": 0.7849962158203141,
-     "changePercent": 0.3792123944940199
+     "price": 207.767,
+     "change": 0.7599962158203084,
+     "changePercent": 0.3671355084259185
     }
    ],
    "regions": [
     "mideast",
     "us"
    ],
-   "price": 162.732,
-   "change": 0.8250023193359368,
-   "changePercent": 0.5095532195360224,
+   "price": 162.654,
+   "change": 0.7470023193359339,
+   "changePercent": 0.46137741421731365,
    "currency": "JPY",
    "history": [
     {
@@ -146,12 +146,12 @@
     {
      "date": "12/29",
      "day": "2026-12-29",
-     "close": 162.73199462890625
+     "close": 162.6540069580078
     }
    ],
    "move": {
-    "ratio": 2.54,
-    "rank": 44,
+    "ratio": 2.3,
+    "rank": 54,
     "days": 259
    },
    "year": [
@@ -1453,7 +1453,7 @@
     {
      "date": "12/29",
      "day": "2026-12-29",
-     "close": 162.73199462890625
+     "close": 162.6540069580078
     }
    ],
    "intraday": [
@@ -1627,31 +1627,247 @@
     },
     {
      "date": "12:30",
+     "close": 162.74600219726562
+    },
+    {
+     "date": "12:35",
+     "close": 162.7449951171875
+    },
+    {
+     "date": "12:40",
+     "close": 162.7270050048828
+    },
+    {
+     "date": "12:45",
+     "close": 162.72799682617188
+    },
+    {
+     "date": "12:50",
+     "close": 162.7270050048828
+    },
+    {
+     "date": "12:55",
+     "close": 162.72799682617188
+    },
+    {
+     "date": "13:00",
+     "close": 162.68899536132812
+    },
+    {
+     "date": "13:05",
+     "close": 162.677001953125
+    },
+    {
+     "date": "13:10",
+     "close": 162.68299865722656
+    },
+    {
+     "date": "13:15",
+     "close": 162.656005859375
+    },
+    {
+     "date": "13:20",
+     "close": 162.6739959716797
+    },
+    {
+     "date": "13:25",
+     "close": 162.67100524902344
+    },
+    {
+     "date": "13:30",
+     "close": 162.66400146484375
+    },
+    {
+     "date": "13:35",
+     "close": 162.64700317382812
+    },
+    {
+     "date": "13:40",
+     "close": 162.63999938964844
+    },
+    {
+     "date": "13:45",
+     "close": 162.64500427246094
+    },
+    {
+     "date": "13:50",
+     "close": 162.6219940185547
+    },
+    {
+     "date": "13:55",
+     "close": 162.63600158691406
+    },
+    {
+     "date": "14:00",
+     "close": 162.6439971923828
+    },
+    {
+     "date": "14:05",
+     "close": 162.6649932861328
+    },
+    {
+     "date": "14:10",
+     "close": 162.6790008544922
+    },
+    {
+     "date": "14:15",
+     "close": 162.68899536132812
+    },
+    {
+     "date": "14:20",
+     "close": 162.6820068359375
+    },
+    {
+     "date": "14:25",
+     "close": 162.68600463867188
+    },
+    {
+     "date": "14:30",
+     "close": 162.68899536132812
+    },
+    {
+     "date": "14:35",
+     "close": 162.75599670410156
+    },
+    {
+     "date": "14:40",
+     "close": 162.7570037841797
+    },
+    {
+     "date": "14:45",
+     "close": 162.7550048828125
+    },
+    {
+     "date": "14:50",
+     "close": 162.71800231933594
+    },
+    {
+     "date": "14:55",
+     "close": 162.74200439453125
+    },
+    {
+     "date": "15:00",
+     "close": 162.73899841308594
+    },
+    {
+     "date": "15:05",
+     "close": 162.7429962158203
+    },
+    {
+     "date": "15:10",
+     "close": 162.76600646972656
+    },
+    {
+     "date": "15:15",
+     "close": 162.76400756835938
+    },
+    {
+     "date": "15:20",
+     "close": 162.77200317382812
+    },
+    {
+     "date": "15:25",
+     "close": 162.7740020751953
+    },
+    {
+     "date": "15:30",
+     "close": 162.74600219726562
+    },
+    {
+     "date": "15:35",
+     "close": 162.73399353027344
+    },
+    {
+     "date": "15:40",
      "close": 162.72900390625
     },
     {
-     "date": "12:31",
-     "close": 162.72900390625
+     "date": "15:45",
+     "close": 162.70899963378906
+    },
+    {
+     "date": "15:50",
+     "close": 162.7310028076172
+    },
+    {
+     "date": "15:55",
+     "close": 162.6959991455078
+    },
+    {
+     "date": "16:00",
+     "close": 162.72000122070312
+    },
+    {
+     "date": "16:05",
+     "close": 162.6820068359375
+    },
+    {
+     "date": "16:10",
+     "close": 162.68800354003906
+    },
+    {
+     "date": "16:15",
+     "close": 162.69700622558594
+    },
+    {
+     "date": "16:20",
+     "close": 162.68499755859375
+    },
+    {
+     "date": "16:25",
+     "close": 162.6959991455078
+    },
+    {
+     "date": "16:30",
+     "close": 162.697998046875
+    },
+    {
+     "date": "16:35",
+     "close": 162.6999969482422
+    },
+    {
+     "date": "16:40",
+     "close": 162.66900634765625
+    },
+    {
+     "date": "16:45",
+     "close": 162.677001953125
+    },
+    {
+     "date": "16:50",
+     "close": 162.68899536132812
+    },
+    {
+     "date": "16:55",
+     "close": 162.67599487304688
+    },
+    {
+     "date": "17:00",
+     "close": 162.66000366210938
+    },
+    {
+     "date": "17:03",
+     "close": 162.6540069580078
     }
    ],
    "news": [
     {
-     "title": "米ドル/円【USDJPY】：外国為替相場FXレート・チャートをリアルタイム表示",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzbWxqc1ltSU1ndEE0VElnZldUTGdyRVJpOTdKeXBsc0RDSm40dm9kLTJqaDZlOVpoR2E5eEZIX1o0bFR1SFR2N2k4WjRiTnN5dHVBTHJn?oc=5",
+     "title": "【ドル/円、今夜の見通し】ドル/円、止まらない円安！キューバ情勢と1月「下落」アノマリー＿2026/12/29",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HTnhlYUpCMmFQWldMWmdyZzBXM2VsRjJtNnhaX1hHT3V3QWRQMUlfc3hSV2FqZnlWRFlVMi1SVjlESG9leEJBN19JaTlNWWEwZWNXMktLeUpGdEQ2czZ2c1ZZcw?oc=5",
+     "source": "外為どっとコム",
+     "published": "2026-12-29T15:16:00+09:00"
+    },
+    {
+     "title": "アメリカ ドル / 日本 円【USDJPY=X】：為替レート・相場",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQa1U5NTk2aS1xRjBZb0dxSzJocWtGel9GdVBUTEx4TVhJY0R1cHB1aGlFZnltb1dpQ3lYVmd2M09TUnMxXzV2cE1GR1kxbGhHWXNGUQ?oc=5",
      "source": "Yahoo!ファイナンス",
-     "published": "2026-12-29T09:43:11+09:00"
+     "published": "2026-12-29T14:34:29+09:00"
     },
     {
-     "title": "豪ドル円見通し｜106円台回復なるか？豪CPIは年明けに持ち越し、年末年始の相場急変に警戒 2026年12月29日",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83QUhsaG9qcTV2U3Y1MWpYbU9mSTRGQ3NkMVFZZE5SYS0xMGtic3lSU0RBb1M0QmR3cE4zTmQtRHdPM1FNdmhHN0I5di1MTXJUYk95ZHdQYWF3OVZhaVRHOHBSOA?oc=5",
+     "title": "【テクニカル】一目チェック1＝ドル円、転換線が支持 ユーロドルは同線が抵抗に",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0d3drMno1WjBIZHdJM29uUGk5Y3FqaFJVVGRlWnZaNm9mc2JrRnNtVmNBc3QxU2M0SUxISUNOQ1hRTzJGTEFvMHUtUXd1N3g4RWhRckV4ajMzODdnVERPV3ljNA?oc=5",
      "source": "外為どっとコム",
-     "published": "2026-12-29T09:40:06+09:00"
-    },
-    {
-     "title": "今日のFX予想： ドル円163円目前 地政学リスクと為替介入に注目 2026/12/29",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rQWFac05HdzNCNVdlZEZhSWppaWVQRnNjNTZMdWRPTHd0UW5UMEZWYmdLbnk3M3RUVlBBWUhpRGZZMTJsU0xmRHBCWmdIMWpxbi1BZ2VLaWtpRXNuc2h5bzd1UQ?oc=5",
-     "source": "外為どっとコム",
-     "published": "2026-12-29T09:11:00+09:00"
+     "published": "2026-12-29T13:31:13+09:00"
     }
    ],
    "marks": [
@@ -1663,6 +1879,12 @@
        "title": "午後3時のドルは161円前半に上昇、ＦＯＭＣ待ちの中で買い優勢 | ロイター",
        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80U2ZxN2hCNHRMeXpDS1owd0hRY0tkd3FybGc5WUZSOTVETlBKRk5tamhURUkzZ1FEODZ2cFNCclc4cXJqNW9MdEhRTWxadnVXRFZNUDg2b1p5SXZ5MFpUQ2pncDVzZ2VqTGIxbjBQMkdUcng5VDFkLXd3YmJhZw?oc=5",
        "source": "Reuters",
+       "published": "2026-12-08T17:00:00+09:00"
+      },
+      {
+       "title": "【ドル/円、今夜の見通し】ドル/円、160円割れの可能性は？FOMC開幕で様子見ムードか＿2026/12/8",
+       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hcUNabDNlR2xReWQ2Rm9pMUYzckN6RWtvOUE3eXBrTlhvLUcyYlQ5MTJsa2l1MktJMEZlXzI1RXpsZDlfNFVzUU9oNW43RVZFZjFUdVlxakFHb3E0VDFrSFF4OA?oc=5",
+       "source": "外為どっとコム",
        "published": "2026-12-08T17:00:00+09:00"
       }
      ]
@@ -1678,9 +1900,9 @@
        "published": "2026-12-09T17:00:00+09:00"
       },
       {
-       "title": "円売り継続、米ＦＯＭＣを目前に控えて ドル円１６１円台前半＝ロンドン為替概況",
-       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE82WlNOa0tNYWMtN3kyczZIZVk2MF9GOTlTczJzVnZwblo1SGZwWEpUQmp0NGk0VVVhRUtIakJMWlFWVXlZRFZEaQ?oc=5",
-       "source": "みんかぶ FX/為替",
+       "title": "【今日のドル円】昨日の振り返りと今日のドル円相場見通し「リスク回避一服で160.78円引け、今夜（翌4時）のFOMCとウォーシュ議長会見が最大の焦点」 2026年12月9日",
+       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iX0U3dG1yOVhyemx4OE9peWhNSFRMRkZqRUhiYWtHNngzN1lBVkRNYnlxdk1CaG1fY2ZiY2YtVDl3WWotYWdJeG9jRFVTM0FSUmhaVXNZY1B2Rnh5Z3RlcmN4RQ?oc=5",
+       "source": "外為どっとコム",
        "published": "2026-12-09T17:00:00+09:00"
       }
      ]
@@ -1705,19 +1927,19 @@
     },
     {
      "date": "12/29",
-     "change": 0.51,
+     "change": 0.46,
      "news": [
       {
-       "title": "米ドル/円【USDJPY】：外国為替相場FXレート・チャートをリアルタイム表示",
-       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzbWxqc1ltSU1ndEE0VElnZldUTGdyRVJpOTdKeXBsc0RDSm40dm9kLTJqaDZlOVpoR2E5eEZIX1o0bFR1SFR2N2k4WjRiTnN5dHVBTHJn?oc=5",
-       "source": "Yahoo!ファイナンス",
-       "published": "2026-12-29T09:43:11+09:00"
+       "title": "【ドル/円、今夜の見通し】ドル/円、止まらない円安！キューバ情勢と1月「下落」アノマリー＿2026/12/29",
+       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HTnhlYUpCMmFQWldMWmdyZzBXM2VsRjJtNnhaX1hHT3V3QWRQMUlfc3hSV2FqZnlWRFlVMi1SVjlESG9leEJBN19JaTlNWWEwZWNXMktLeUpGdEQ2czZ2c1ZZcw?oc=5",
+       "source": "外為どっとコム",
+       "published": "2026-12-29T15:16:00+09:00"
       },
       {
-       "title": "豪ドル円見通し｜106円台回復なるか？豪CPIは年明けに持ち越し、年末年始の相場急変に警戒 2026年12月29日",
-       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83QUhsaG9qcTV2U3Y1MWpYbU9mSTRGQ3NkMVFZZE5SYS0xMGtic3lSU0RBb1M0QmR3cE4zTmQtRHdPM1FNdmhHN0I5di1MTXJUYk95ZHdQYWF3OVZhaVRHOHBSOA?oc=5",
-       "source": "外為どっとコム",
-       "published": "2026-12-29T09:40:06+09:00"
+       "title": "アメリカ ドル / 日本 円【USDJPY=X】：為替レート・相場",
+       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQa1U5NTk2aS1xRjBZb0dxSzJocWtGel9GdVBUTEx4TVhJY0R1cHB1aGlFZnltb1dpQ3lYVmd2M09TUnMxXzV2cE1GR1kxbGhHWXNGUQ?oc=5",
+       "source": "Yahoo!ファイナンス",
+       "published": "2026-12-29T14:34:29+09:00"
       }
      ]
     }
@@ -1725,15 +1947,15 @@
    "buzz": [
     {
      "day": "2026-12-23",
-     "count": 5
+     "count": 4
     },
     {
      "day": "2026-12-24",
-     "count": 5
+     "count": 4
     },
     {
      "day": "2026-12-25",
-     "count": 5
+     "count": 4
     },
     {
      "day": "2026-12-26",
@@ -1741,7 +1963,7 @@
     },
     {
      "day": "2026-12-27",
-     "count": 2
+     "count": 0
     },
     {
      "day": "2026-12-28",
@@ -1749,7 +1971,7 @@
     },
     {
      "day": "2026-12-29",
-     "count": 10
+     "count": 15
     }
    ]
   },
@@ -1759,42 +1981,40 @@
    "keyword": "ユーロドル",
    "symbol": "EURUSD=X",
    "kind": "fx",
-   "errors": [
-    "ニュースを取得できませんでした"
-   ],
+   "errors": [],
    "peers": [
     {
      "name": "ドル指数",
      "code": "DX-Y.NYB",
      "symbol": "DX-Y.NYB",
-     "price": 106.445,
-     "change": 0.04499847412108693,
-     "changePercent": 0.04229179837947867
+     "price": 106.458,
+     "change": 0.05799847412109216,
+     "changePercent": 0.054509843317046947
     },
     {
      "name": "ユーロ/円",
      "code": "EURJPY",
      "symbol": "EURJPY=X",
-     "price": 173.596,
-     "change": 0.37700585937500364,
-     "changePercent": 0.21764695104333512
+     "price": 173.446,
+     "change": 0.22700585937499795,
+     "changePercent": 0.1310513667979777
     },
     {
      "name": "英ポンド/米ドル",
      "code": "GBPUSD",
      "symbol": "GBPUSD=X",
-     "price": 1.277,
-     "change": -0.0015925865173340714,
-     "changePercent": -0.12455777814823742
+     "price": 1.2775,
+     "change": -0.0010925865173339044,
+     "changePercent": -0.08545228001907332
     }
    ],
    "regions": [
     "europe",
     "us"
    ],
-   "price": 1.0669,
-   "change": -0.002939119911193888,
-   "changePercent": -0.2747254102502684,
+   "price": 1.0667,
+   "change": -0.003139119911193866,
+   "changePercent": -0.293419809835935,
    "currency": "USD",
    "history": [
     {
@@ -1900,12 +2120,12 @@
     {
      "date": "12/29",
      "day": "2026-12-29",
-     "close": 1.066894292831421
+     "close": 1.0666667222976685
     }
    ],
    "move": {
-    "ratio": 1.25,
-    "rank": 104,
+    "ratio": 1.33,
+    "rank": 96,
     "days": 259
    },
    "year": [
@@ -3207,7 +3427,7 @@
     {
      "date": "12/29",
      "day": "2026-12-29",
-     "close": 1.066894292831421
+     "close": 1.0666667222976685
     }
    ],
    "intraday": [
@@ -3381,10 +3601,341 @@
     },
     {
      "date": "12:30",
+     "close": 1.0667804479599
+    },
+    {
+     "date": "12:35",
+     "close": 1.0667804479599
+    },
+    {
+     "date": "12:40",
      "close": 1.066894292831421
+    },
+    {
+     "date": "12:45",
+     "close": 1.066894292831421
+    },
+    {
+     "date": "12:50",
+     "close": 1.066894292831421
+    },
+    {
+     "date": "12:55",
+     "close": 1.066894292831421
+    },
+    {
+     "date": "13:00",
+     "close": 1.066894292831421
+    },
+    {
+     "date": "13:05",
+     "close": 1.067121982574463
+    },
+    {
+     "date": "13:10",
+     "close": 1.067008137702942
+    },
+    {
+     "date": "13:15",
+     "close": 1.067008137702942
+    },
+    {
+     "date": "13:20",
+     "close": 1.066894292831421
+    },
+    {
+     "date": "13:25",
+     "close": 1.0667804479599
+    },
+    {
+     "date": "13:30",
+     "close": 1.066894292831421
+    },
+    {
+     "date": "13:35",
+     "close": 1.066894292831421
+    },
+    {
+     "date": "13:40",
+     "close": 1.067008137702942
+    },
+    {
+     "date": "13:45",
+     "close": 1.067008137702942
+    },
+    {
+     "date": "13:50",
+     "close": 1.066894292831421
+    },
+    {
+     "date": "13:55",
+     "close": 1.066894292831421
+    },
+    {
+     "date": "14:00",
+     "close": 1.067008137702942
+    },
+    {
+     "date": "14:05",
+     "close": 1.0667804479599
+    },
+    {
+     "date": "14:10",
+     "close": 1.066894292831421
+    },
+    {
+     "date": "14:15",
+     "close": 1.0667804479599
+    },
+    {
+     "date": "14:20",
+     "close": 1.066894292831421
+    },
+    {
+     "date": "14:25",
+     "close": 1.0667804479599
+    },
+    {
+     "date": "14:30",
+     "close": 1.066894292831421
+    },
+    {
+     "date": "14:35",
+     "close": 1.067008137702942
+    },
+    {
+     "date": "14:40",
+     "close": 1.066894292831421
+    },
+    {
+     "date": "14:45",
+     "close": 1.067008137702942
+    },
+    {
+     "date": "14:50",
+     "close": 1.0673497915267944
+    },
+    {
+     "date": "14:55",
+     "close": 1.0672358274459839
+    },
+    {
+     "date": "15:00",
+     "close": 1.067008137702942
+    },
+    {
+     "date": "15:05",
+     "close": 1.0672358274459839
+    },
+    {
+     "date": "15:10",
+     "close": 1.067121982574463
+    },
+    {
+     "date": "15:15",
+     "close": 1.067008137702942
+    },
+    {
+     "date": "15:20",
+     "close": 1.066894292831421
+    },
+    {
+     "date": "15:25",
+     "close": 1.066894292831421
+    },
+    {
+     "date": "15:30",
+     "close": 1.067008137702942
+    },
+    {
+     "date": "15:35",
+     "close": 1.066894292831421
+    },
+    {
+     "date": "15:40",
+     "close": 1.066894292831421
+    },
+    {
+     "date": "15:45",
+     "close": 1.0667804479599
+    },
+    {
+     "date": "15:50",
+     "close": 1.066894292831421
+    },
+    {
+     "date": "15:55",
+     "close": 1.066894292831421
+    },
+    {
+     "date": "16:00",
+     "close": 1.067008137702942
+    },
+    {
+     "date": "16:05",
+     "close": 1.067121982574463
+    },
+    {
+     "date": "16:10",
+     "close": 1.0672358274459839
+    },
+    {
+     "date": "16:15",
+     "close": 1.067121982574463
+    },
+    {
+     "date": "16:20",
+     "close": 1.0667804479599
+    },
+    {
+     "date": "16:25",
+     "close": 1.0667804479599
+    },
+    {
+     "date": "16:30",
+     "close": 1.067008137702942
+    },
+    {
+     "date": "16:35",
+     "close": 1.067121982574463
+    },
+    {
+     "date": "16:40",
+     "close": 1.0672358274459839
+    },
+    {
+     "date": "16:45",
+     "close": 1.067008137702942
+    },
+    {
+     "date": "16:50",
+     "close": 1.066894292831421
+    },
+    {
+     "date": "16:55",
+     "close": 1.0665528774261475
+    },
+    {
+     "date": "17:00",
+     "close": 1.0665528774261475
+    },
+    {
+     "date": "17:02",
+     "close": 1.0666667222976685
     }
    ],
-   "news": []
+   "news": [
+    {
+     "title": "ドル円１６２．７５近辺、ユーロドル１．０６６５近辺＝ロンドン為替",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKVl9SaUNwYmpRcjZQQndEZVlpWDNfS3lxV2hjMW5SbUpEVlZXWHFvWDZCVmp1QWdObFY4M0xOcmU0cE9TS1lydQ?oc=5",
+     "source": "みんかぶ FX/為替",
+     "published": "2026-12-29T15:41:11+09:00"
+    },
+    {
+     "title": "【テクニカル】一目チェック1＝ドル円、転換線が支持 ユーロドルは同線が抵抗に",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0d3drMno1WjBIZHdJM29uUGk5Y3FqaFJVVGRlWnZaNm9mc2JrRnNtVmNBc3QxU2M0SUxISUNOQ1hRTzJGTEFvMHUtUXd1N3g4RWhRckV4ajMzODdnVERPV3ljNA?oc=5",
+     "source": "外為どっとコム",
+     "published": "2026-12-29T13:31:13+09:00"
+    },
+    {
+     "title": "【テクニカル】日足テクニカル・ユーロドル＝再び12/16安値を巡る攻防に",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43Ql9jbFBadm40SXFzNXZJRW9PWFc2clIxNmloUWhrODhTQ3c4YnZUWXI5RGFOSjAtb1VjSVpNYTV1eTRxUWQ1SHBRejJmZU02UllEcV9RaXdIbDVIczVkY25iOA?oc=5",
+     "source": "外為どっとコム",
+     "published": "2026-12-29T12:15:11+09:00"
+    }
+   ],
+   "marks": [
+    {
+     "date": "12/11",
+     "change": -1.19,
+     "news": [
+      {
+       "title": "ユーロドル、一時１．０８ドル割れ ショート解消が下値を支えるとの指摘も＝ＮＹ為替 -",
+       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBZbF93Y05wTGh0Q01CMXEyMjQxeTA3OEpUSWNsVnEyWUU2X08tRUI2UTZ5Z243d3huMHoxWXJHcDFGSnRuVk1VMg?oc=5",
+       "source": "みんかぶ FX/為替",
+       "published": "2026-12-11T17:00:00+09:00"
+      },
+      {
+       "title": "【見通し】ロンドン為替見通し＝ユーロドル、仏下院と米国議会の採決に要注目か",
+       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzQWkyVU9xUjNoSVdVRjF3RF8tZ2FVQXRmTFNQOU1BdVhpMTBON2NydDFoa18zcmg5Tjg3cDNfOVFTb2xvRm04UXJ3ZERnMXlWdEM4YVg2QVQya1E2YUFDdmxwdw?oc=5",
+       "source": "外為どっとコム",
+       "published": "2026-12-11T17:00:00+09:00"
+      }
+     ]
+    },
+    {
+     "date": "12/17",
+     "change": -0.82,
+     "news": [
+      {
+       "title": "【テクニカル】日足テクニカル・ユーロドル＝転換線付近から下放れて安値更新",
+       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1MUZOZjlVXzA3Vl9uVG15UTI5c2Fob0dQRkRzc2VZendKYmRtaVNST0RSNlUtdjRxdFJNWDJfWUlqeXZDR21XbTg4ck1HODA1aUR1WHNvM2ZlMGlWdmYtdVRFTQ?oc=5",
+       "source": "外為どっとコム",
+       "published": "2026-12-17T12:23:12+09:00"
+      }
+     ]
+    },
+    {
+     "date": "12/18",
+     "change": 0.55,
+     "news": [
+      {
+       "title": "【見通し】ロンドン為替見通し＝ユーロドルは上値の重い展開か、欧州高官発言とLNDFIXのフローに警戒",
+       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BcURnMHlGWUJUWlJNWnRvNnNTNmViU1BhaTl0YlJZekllX1lKSUl3ZkpzS1J3czNTano3NVk0VzExcmc4c09rTVNSVDJNN2dzRWEwRkNMYnR6YUR2X0pXOUl0MA?oc=5",
+       "source": "外為どっとコム",
+       "published": "2026-12-18T13:42:00+09:00"
+      },
+      {
+       "title": "【見通し】週間為替展望（ドル／ユーロ）-ドル円、11月米PCEデフレーターに注目",
+       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84eWt3TTROc2UxczBmYjhtXzlWYmVLcEhBc2p2eklUZU9pNkVwaC1YUWpsaVdsZVQ3dS10dTVWZ05kRHdiSk9oVzFxMzBtdF9Xb3ZReTBFZjBlZ3cyYjFBN0pydw?oc=5",
+       "source": "外為どっとコム",
+       "published": "2026-12-18T11:26:16+09:00"
+      }
+     ]
+    },
+    {
+     "date": "12/21",
+     "change": -0.47,
+     "news": [
+      {
+       "title": "【テクニカル】日足テクニカル・ユーロドル＝転換線は低下見込み、下向きバイアスが継続",
+       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42R01yZmYtOEh2cWhjYU5rdjNkS0ZBS05kVExyWlBnNGdQNWMya0lBZDBoRWlLLWpkQnpxQ3RNd0pRemRORFNCNENiU0htcklhU3pkUUFVUk84THBiQUx6bm9kaw?oc=5",
+       "source": "外為どっとコム",
+       "published": "2026-12-21T12:14:13+09:00"
+      }
+     ]
+    }
+   ],
+   "buzz": [
+    {
+     "day": "2026-12-23",
+     "count": 5
+    },
+    {
+     "day": "2026-12-24",
+     "count": 7
+    },
+    {
+     "day": "2026-12-25",
+     "count": 3
+    },
+    {
+     "day": "2026-12-26",
+     "count": 0
+    },
+    {
+     "day": "2026-12-27",
+     "count": 0
+    },
+    {
+     "day": "2026-12-28",
+     "count": 6
+    },
+    {
+     "day": "2026-12-29",
+     "count": 6
+    }
+   ]
   },
   {
    "name": "ネクステラ・エナジー",
@@ -5124,16 +5675,16 @@
      "published": "2026-12-27T17:19:23+09:00"
     },
     {
+     "title": "【独自】HD現代の変圧器・斗山のタービン…テキサスで受注獲得へ",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92SUlCVHEtak0weno5UnNnOFQwbVNuM1U3NG41di1UTGYtSnU5MENNZEc2bjV5a1gwQ01TUWxwYkJ3VTVrR3VJVHlEbklCaGhXWjNr?oc=5",
+     "source": "매일경제",
+     "published": "2026-12-27T17:17:58+09:00"
+    },
+    {
      "title": "縦型ショートドラマアプリ・FOD SHORT、欧州と韓国でサービス開始 世界81の国・地域、20言語に対応へ(2/2)",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52UXRVbElaLTFYZmlwdmhZWHdUemhIVG9mUFNGVDIxT0dmeFVIemVEWENEZWVPR0F6NEdNQktpTWt3TXFkdVo2V3VIc3pfa3BKeEE?oc=5",
      "source": "WEBザテレビジョン",
      "published": "2026-12-26T14:57:00+09:00"
-    },
-    {
-     "title": "米XPLRインフラストラクチャーのユニットがほぼ倍増、アレスが1ユニット11ドルでの買収に合意",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vZkdfWGctclVrRmRPbnRwd2REeElnLUc2T0xWZm1BbTF0Y0RScUtSZGRkdjBaTlhmaVhYSjQ5czZLSXRyQWVzVmNUMmpwVUxvZVhaWjF6REVhcDRTUEdkUElZSUxJSEFaLUtZWHo4SGYyQWVM?oc=5",
-     "source": "BigGo ファイナンス",
-     "published": "2026-12-25T01:25:00+09:00"
     }
    ],
    "marks": [],
@@ -5156,7 +5707,7 @@
     },
     {
      "day": "2026-12-27",
-     "count": 1
+     "count": 2
     },
     {
      "day": "2026-12-28",
@@ -6967,15 +7518,15 @@
      "change": 11.75,
      "news": [
       {
-       "title": "盗難車に大量のエヌビディア製品 320億円相当の半導体チップ押収 アメリカ",
-       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SZFBBOGZrU2I2akM3cEU3TmI1VC1Wd0ZnUUJHSWszVmxDUHRHTWE1Y0ttTXBSYjREZUJIVlg2bkZyb2diTDFfRlY1RnRsZXE4dXpDdFdiQWNEWGdaYnAwUHJsY29XZ09hUmFEMEFiWXlYUVY4LURZS25B?oc=5",
-       "source": "テレ朝NEWS",
-       "published": "2026-12-17T17:00:00+09:00"
-      },
-      {
        "title": "エヌビディアCEO、他の外国籍女性とも性的関係 非公開聴取で認める",
        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91LVRvNjJ2MXZSczdvZG9oZHVQenZZY3QwRldTd1c5UXpVSGZpREtSM0luYnNOMUhHQUtxanVCaHVrOWsyOERuVC1zRlFjVFJr?oc=5",
        "source": "CNN.co.jp",
+       "published": "2026-12-17T17:00:00+09:00"
+      },
+      {
+       "title": "盗難車に大量のエヌビディア製品 320億円相当の半導体チップ押収 アメリカ",
+       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SZFBBOGZrU2I2akM3cEU3TmI1VC1Wd0ZnUUJHSWszVmxDUHRHTWE1Y0ttTXBSYjREZUJIVlg2bkZyb2diTDFfRlY1RnRsZXE4dXpDdFdiQWNEWGdaYnAwUHJsY29XZ09hUmFEMEFiWXlYUVY4LURZS25B?oc=5",
+       "source": "テレ朝NEWS",
        "published": "2026-12-17T17:00:00+09:00"
       }
      ]
@@ -6988,7 +7539,7 @@
     },
     {
      "day": "2026-12-24",
-     "count": 7
+     "count": 6
     },
     {
      "day": "2026-12-25",
@@ -7024,9 +7575,9 @@
      "name": "日経平均",
      "code": "^N225",
      "symbol": "^N225",
-     "price": 60563.83,
-     "change": 616.5604687500017,
-     "changePercent": 1.0285046734757353
+     "price": 60755.81,
+     "change": 808.5404687499977,
+     "changePercent": 1.3487527873617537
     },
     {
      "name": "NYダウ",
@@ -7038,9 +7589,9 @@
     }
    ],
    "regions": [],
-   "price": 415.4,
-   "change": 2.8999999999999773,
-   "changePercent": 0.7030303030302976,
+   "price": 417.5,
+   "change": 5.0,
+   "changePercent": 1.2121212121212122,
    "currency": "JPY",
    "history": [
     {
@@ -7151,12 +7702,12 @@
     {
      "date": "12/29",
      "day": "2026-12-29",
-     "close": 415.3999938964844
+     "close": 417.5
     }
    ],
    "move": {
-    "ratio": 0.85,
-    "rank": 143,
+    "ratio": 1.46,
+    "rank": 80,
     "days": 242
    },
    "year": [
@@ -8373,7 +8924,7 @@
     {
      "date": "12/29",
      "day": "2026-12-29",
-     "close": 415.3999938964844
+     "close": 417.5
     }
    ],
    "intraday": [
@@ -8496,26 +9047,170 @@
     {
      "date": "11:30",
      "close": 415.3999938964844
+    },
+    {
+     "date": "12:30",
+     "close": 415.3999938964844
+    },
+    {
+     "date": "12:35",
+     "close": 415.5
+    },
+    {
+     "date": "12:40",
+     "close": 415.5
+    },
+    {
+     "date": "12:45",
+     "close": 415.3999938964844
+    },
+    {
+     "date": "12:50",
+     "close": 415.5
+    },
+    {
+     "date": "12:55",
+     "close": 415.6000061035156
+    },
+    {
+     "date": "13:00",
+     "close": 415.5
+    },
+    {
+     "date": "13:05",
+     "close": 415.6000061035156
+    },
+    {
+     "date": "13:10",
+     "close": 415.3999938964844
+    },
+    {
+     "date": "13:15",
+     "close": 415.29998779296875
+    },
+    {
+     "date": "13:20",
+     "close": 415.5
+    },
+    {
+     "date": "13:25",
+     "close": 415.3999938964844
+    },
+    {
+     "date": "13:30",
+     "close": 415.6000061035156
+    },
+    {
+     "date": "13:35",
+     "close": 415.3999938964844
+    },
+    {
+     "date": "13:40",
+     "close": 415.79998779296875
+    },
+    {
+     "date": "13:45",
+     "close": 415.70001220703125
+    },
+    {
+     "date": "13:50",
+     "close": 415.5
+    },
+    {
+     "date": "13:55",
+     "close": 415.5
+    },
+    {
+     "date": "14:00",
+     "close": 415.3999938964844
+    },
+    {
+     "date": "14:05",
+     "close": 415.79998779296875
+    },
+    {
+     "date": "14:10",
+     "close": 416.20001220703125
+    },
+    {
+     "date": "14:15",
+     "close": 416.1000061035156
+    },
+    {
+     "date": "14:20",
+     "close": 416.0
+    },
+    {
+     "date": "14:25",
+     "close": 415.8999938964844
+    },
+    {
+     "date": "14:30",
+     "close": 415.79998779296875
+    },
+    {
+     "date": "14:35",
+     "close": 415.8999938964844
+    },
+    {
+     "date": "14:40",
+     "close": 415.8999938964844
+    },
+    {
+     "date": "14:45",
+     "close": 416.1000061035156
+    },
+    {
+     "date": "14:50",
+     "close": 416.1000061035156
+    },
+    {
+     "date": "14:55",
+     "close": 416.20001220703125
+    },
+    {
+     "date": "15:00",
+     "close": 416.1000061035156
+    },
+    {
+     "date": "15:05",
+     "close": 416.29998779296875
+    },
+    {
+     "date": "15:10",
+     "close": 416.3999938964844
+    },
+    {
+     "date": "15:15",
+     "close": 416.6000061035156
+    },
+    {
+     "date": "15:20",
+     "close": 416.79998779296875
+    },
+    {
+     "date": "15:30",
+     "close": 417.5
     }
    ],
    "news": [
     {
-     "title": "日経平均は３営業日ぶり大幅反発、ＴＯＰＩＸも上昇＝２９日前引け(ウエルスアドバイザー)",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeEpJR1BrZ1pqaVlFUUd6ME1DYUtQSEdrXzRMWUZ1S2t2VVg4cW1PTDlpN0hYbDQ3WFRNM181SXZGOEo2a2JoNUhCWF90LXp5NWlyV1pJZ1hzMWVtYnQzX2p5OVl5ekwwNkR3ZWloSEVuSExBUEJaWDBmYTlBTFJQaDFuZ19udFE?oc=5",
+     "title": "TOPIXブル2倍上場投信【1568】：株価・株式情報（夜間PTS含む）",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0eEVQb25fSmZGMURXT3Ytekp6ckswNVhESXNNanlMNDJJYTk0UTV0TXR4WVRTSVptcVV2LTRYdGVaNGptMG5UVjNCcTBLR1QxRGc?oc=5",
      "source": "Yahoo!ファイナンス",
-     "published": "2026-12-29T12:08:23+09:00"
+     "published": "2026-12-29T15:07:23+09:00"
     },
     {
-     "title": "TOPIX先物は前日比30.5pt高の3956.0ptで開始、アドバンテストなどが買われる／先物ＯＰ市場ウォッチ(フィスコ)",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT0twMHhCR1M2WlJBWWtzTEFYM0hxVzN5NmlCdEQtYVN5dW9vUEVXRjBncV95ZFowRW8tUlIwamRZSnl5MzlZSjRRR1NiWmt4TjFWcmx6MTllYkNOR19USDdUTDdTRmlOTXgzVXVseURCWkg0dE0tVzJPY3lJdEVaWHMydWg3RjA?oc=5",
+     "title": "eMAXIS Slim国内株式(TOPIX)【03317172】：基準価格・投資信託情報",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSalpJb2FzZjBqSU1vTFo3RVd1X3liczdRc25wZU9jMVI2dWJ0R0xDcU1UaWhMOUNxODRGdlNhMU5JYkUzaWJnNEk1QThpODAwM2x4Yg?oc=5",
      "source": "Yahoo!ファイナンス",
-     "published": "2026-12-29T09:04:38+09:00"
+     "published": "2026-12-29T13:52:19+09:00"
     },
     {
      "title": "iシェアーズ・コア TOPIX ETF【1475】：株価・株式情報（夜間PTS含む）",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UeEVQSXVyZFJDaUNtNzZnRFBpVzhyZmVBMkhZN2pnX0lCNHR2ZXBEemdHTVEwSW1ia0tXeThUS2dYcFotbEhGbVR3ZUdRZEhRaGc?oc=5",
      "source": "Yahoo!ファイナンス",
-     "published": "2026-12-29T08:55:04+09:00"
+     "published": "2026-12-29T13:14:07+09:00"
     }
    ],
    "marks": [
@@ -8523,6 +9218,12 @@
      "date": "12/04",
      "change": -1.81,
      "news": [
+      {
+       "title": "【日本株】“TOPIX除外”対策で｢増配｣が見込める実力派の2銘柄！ 14期連続増配を計画する｢S FOODS｣、大幅増配で利回り5％前後に上昇の｢住友精化｣に注目！（ダイヤモンド・ザイ）",
+       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UaHRWX2pQR1dlUEcyTjl4MFl5TXJqc3RSN09aM3haVm9fRDctaVJFTEhHVW85cFdBZDFyZGtiVW40bDl5UERFRmkwYUY5UVBPck5UMmE4R2ppcS1iWjUtT0tlMFZCMVh5Z2FJVEFJMEFHTUJBZFJGck1UbkdQY2s?oc=5",
+       "source": "Yahoo!ニュース",
+       "published": "2026-12-03T17:00:00+09:00"
+      },
       {
        "title": "ｉＦｒｅｅＥＴＦ ＴＯＰＩＸ（年１回決算型）[1305]：上場ETF（管理会社：大和アセットマネジメント）に関する日々の開示事項 2026年12月3日(適時開示) ：日経会社情報DIGITAL",
        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LNmJRUnZiUU9ISmdpTTNodWdsMEdpdFFNVDZWNWZaTnJ6cEtBV0t4RV9ZLVRGMWFZSnVRZTFYV290cFNxV3AyR0d6QlZuTUk2cEg4b2txcmJEYkkxemdEYzFjUGl5VW5KU2c?oc=5",
@@ -8536,14 +9237,14 @@
      "change": -3.15,
      "news": [
       {
-       "title": "TOPIX-17 医薬品の時系列・推移",
-       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JYnJjYnhzWGZBTlZsWW9wZl9lQ0NQWUt6WjVvUWw4SXR1cU9FOHlDdk1VYU1hX3RDT2QwWng5TTU0Nl9ZbnBXXzNQNzV4RFQxc2JuT2xJWWRSdVdOMFow?oc=5",
-       "source": "Yahoo!ファイナンス",
-       "published": "2026-12-11T01:06:09+09:00"
-      },
-      {
        "title": "TOPIX-17 建設・資材【998412】：掲示板",
        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGdzVGNlVhSTFKZy1NR3NaWEQzLXJpUy1jQXExYnZXdlhzbXg3bkluVy1lTHRuMzFMcVZYWWcwSXZ1REJNSldYQ0JYcldjV3cxTkJpRDM3S0M0QVJN?oc=5",
+       "source": "Yahoo!ファイナンス",
+       "published": "2026-12-10T17:00:00+09:00"
+      },
+      {
+       "title": "TOPIX-17 食品の指数情報・推移",
+       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xYndZVUJGVnVpUUZIVDkzdldBQWZ2LVEycW9wcVBBb25tOXhVUTE4ZmZmaEhDMm9vODY0RjQtVFVFU1VTaWFLYW9XZ2R3UmtJbXpWRg?oc=5",
        "source": "Yahoo!ファイナンス",
        "published": "2026-12-10T17:00:00+09:00"
       }
@@ -8566,16 +9267,16 @@
      "change": 1.68,
      "news": [
       {
-       "title": "TOPIX先物：21日寄り付き＝29.5ポイント高、3882.5ポイント",
-       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2Z0pGTjl0Tl9WcTNlU0dtOU4wNVV1dnZLMEFPVWx3b0l2elV0bE4zbE5RVmlGNG1UOW5pLTdjMUxKbW5FZjFXaGdmX2FfY1h1cHBGVk5kRlhyR1NyYmJaag?oc=5",
-       "source": "株探",
-       "published": "2026-12-21T08:46:26+09:00"
-      },
-      {
        "title": "「TOPIX先物」手口情報（18日日中） ABNクリアリン証券取引高トップ、3月限1万7910枚",
        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UWDdOaVlQNUo2UV9uOFZDYlBkSXdFNW1JM0p1eTBPZlFxY0ZtTE5WQW42Nk1yNVBubGQzeWZMWjVRSnlQVVNNcXdaRVNfMlVmUFJxWHdFSnRNVUJsREN5dQ?oc=5",
        "source": "株探",
        "published": "2026-12-18T18:01:18+09:00"
+      },
+      {
+       "title": "【1989（平成元）年12月18日】TOPIXが史上最高値",
+       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uRzdEaTFTWXd0QndiSi1qZmJNV1cxV1dIUVVvZDRwaDVtSmVRSC1XYVZVcEJSelgzVGd1cmlzRmlEMjRma21fRWhKanE4YlFEbVVIbU5rOHlxZw?oc=5",
+       "source": "トウシル",
+       "published": "2026-12-18T17:00:00+09:00"
       }
      ]
     }
@@ -8591,7 +9292,7 @@
     },
     {
      "day": "2026-12-25",
-     "count": 12
+     "count": 10
     },
     {
      "day": "2026-12-26",
@@ -8603,7 +9304,7 @@
     },
     {
      "day": "2026-12-28",
-     "count": 6
+     "count": 7
     },
     {
      "day": "2026-12-29",
@@ -8623,33 +9324,33 @@
      "name": "日経平均",
      "code": "^N225",
      "symbol": "^N225",
-     "price": 60563.83,
-     "change": 616.5604687500017,
-     "changePercent": 1.0285046734757353
+     "price": 60755.81,
+     "change": 808.5404687499977,
+     "changePercent": 1.3487527873617537
     },
     {
      "name": "三井住友FG",
      "code": "8316",
      "symbol": "8316.T",
-     "price": 2987.0,
-     "change": 10.0,
-     "changePercent": 0.3359086328518643
+     "price": 2998.5,
+     "change": 21.5,
+     "changePercent": 0.7222035606315083
     },
     {
      "name": "みずほFG",
      "code": "8411",
      "symbol": "8411.T",
-     "price": 7600.0,
-     "change": 39.0,
-     "changePercent": 0.5158047877264913
+     "price": 7655.0,
+     "change": 94.0,
+     "changePercent": 1.2432217960587224
     }
    ],
    "regions": [
     "us"
    ],
-   "price": 3081.0,
-   "change": 11.0,
-   "changePercent": 0.3583061889250814,
+   "price": 3100.0,
+   "change": 30.0,
+   "changePercent": 0.9771986970684038,
    "currency": "JPY",
    "history": [
     {
@@ -8760,12 +9461,12 @@
     {
      "date": "12/29",
      "day": "2026-12-29",
-     "close": 3081.0
+     "close": 3100.0
     }
    ],
    "move": {
-    "ratio": 0.24,
-    "rank": 215,
+    "ratio": 0.65,
+    "rank": 165,
     "days": 242
    },
    "year": [
@@ -9982,7 +10683,7 @@
     {
      "date": "12/29",
      "day": "2026-12-29",
-     "close": 3081.0
+     "close": 3100.0
     }
    ],
    "intraday": [
@@ -10105,26 +10806,170 @@
     {
      "date": "11:30",
      "close": 3081.0
+    },
+    {
+     "date": "12:30",
+     "close": 3080.0
+    },
+    {
+     "date": "12:35",
+     "close": 3080.0
+    },
+    {
+     "date": "12:40",
+     "close": 3080.0
+    },
+    {
+     "date": "12:45",
+     "close": 3082.0
+    },
+    {
+     "date": "12:50",
+     "close": 3083.0
+    },
+    {
+     "date": "12:55",
+     "close": 3083.0
+    },
+    {
+     "date": "13:00",
+     "close": 3084.0
+    },
+    {
+     "date": "13:05",
+     "close": 3083.0
+    },
+    {
+     "date": "13:10",
+     "close": 3080.0
+    },
+    {
+     "date": "13:15",
+     "close": 3079.0
+    },
+    {
+     "date": "13:20",
+     "close": 3081.0
+    },
+    {
+     "date": "13:25",
+     "close": 3082.0
+    },
+    {
+     "date": "13:30",
+     "close": 3082.0
+    },
+    {
+     "date": "13:35",
+     "close": 3081.0
+    },
+    {
+     "date": "13:40",
+     "close": 3083.0
+    },
+    {
+     "date": "13:45",
+     "close": 3082.0
+    },
+    {
+     "date": "13:50",
+     "close": 3079.0
+    },
+    {
+     "date": "13:55",
+     "close": 3079.0
+    },
+    {
+     "date": "14:00",
+     "close": 3080.0
+    },
+    {
+     "date": "14:05",
+     "close": 3083.0
+    },
+    {
+     "date": "14:10",
+     "close": 3086.0
+    },
+    {
+     "date": "14:15",
+     "close": 3087.0
+    },
+    {
+     "date": "14:20",
+     "close": 3085.0
+    },
+    {
+     "date": "14:25",
+     "close": 3085.0
+    },
+    {
+     "date": "14:30",
+     "close": 3086.0
+    },
+    {
+     "date": "14:35",
+     "close": 3086.0
+    },
+    {
+     "date": "14:40",
+     "close": 3087.0
+    },
+    {
+     "date": "14:45",
+     "close": 3088.0
+    },
+    {
+     "date": "14:50",
+     "close": 3087.0
+    },
+    {
+     "date": "14:55",
+     "close": 3089.0
+    },
+    {
+     "date": "15:00",
+     "close": 3088.0
+    },
+    {
+     "date": "15:05",
+     "close": 3089.0
+    },
+    {
+     "date": "15:10",
+     "close": 3090.0
+    },
+    {
+     "date": "15:15",
+     "close": 3093.0
+    },
+    {
+     "date": "15:20",
+     "close": 3095.0
+    },
+    {
+     "date": "15:30",
+     "close": 3100.0
     }
    ],
    "news": [
+    {
+     "title": "【銘柄で投票】三菱UFJ vs 三井住友 株価が急接近しているメガバンク2社 あなたはどちらが気になる？",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xZjdrdjIxdERKaEtxWV9MSlV3dDdBaE41OWtlc2JoTC1jUUZ0UnF1N3l3VUdOMVluQTI4ZVRNSTEzeHZJSlZSNmd2ZGI0a1B0dmQzaVlqMEtyM3RpbnpfdWhR?oc=5",
+     "source": "media.rakuten-sec.net",
+     "published": "2026-12-29T15:01:43+09:00"
+    },
+    {
+     "title": "三菱UFJ vs 三井住友 株価が急接近しているメガバンク2社 あなたはどちらが気になる？",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqVjNkbGtTTGtNMW8yTEZHRWFLV0oxU2RKMkZwNGg3R0FyMjZtWHJ3TzBDVlg0OFlLRktZcFo2Z05wTElxTEZNNUtKTGNzV2RJdHAtenE4OEZjQQ?oc=5",
+     "source": "トウシル",
+     "published": "2026-12-29T13:38:00+09:00"
+    },
     {
      "title": "【三菱UFJ銀行】コンビニATMの手数料、30日は無料で31日は330円。年末年始に無料で下ろせる場所は？（LIMO）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MUERmLW4wSkJXbEwzZjVVMjNBb29yeHRya2w2cTRORGpOdnlrR0ZESExuQXNfaDgzNlRDb2Fhdkc1QVVWUUpXamlhQ3hiazF0cXhfVTJjdm45U3UzOFJYNGp5Q0xzcU1sMG8wSEhzRDF0NlB6ank1amhiX2tOMFE?oc=5",
      "source": "Yahoo!ニュース",
      "published": "2026-12-29T12:02:00+09:00"
-    },
-    {
-     "title": "三菱ＵＦＪフィナンシャル・グループ[8306]：2027年3月期 中間決算短信（連結）＜米国会計基準＞ 2026年12月29日(適時開示) ：日経会社情報DIGITAL",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0ZEh5UUk3UnNIUXV2QU9JUkMyT3dOaHJYTGIxWUl0Tk9kVk5lQTE4dnd1OWE4VVVrTDFnYVFaZnVWbUo4S1NvQVhFZUUwSjlhaDlQdjFkN05MUEZkSnpxRnZ4TUVWSU5hV0E?oc=5",
-     "source": "日本経済新聞",
-     "published": "2026-12-29T10:00:00+09:00"
-    },
-    {
-     "title": "三菱ＵＦＪ銀 ドル円 公表仲値 １６２．７８",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ZeFhrMjZfUGxScDQwVHNFcDFEUmVVVFBNVFlkY21uWjJraGhNcDdudHpCUlNBM09pZTVhVEJwLUhGSlBVeGdvUA?oc=5",
-     "source": "みんかぶ FX/為替",
-     "published": "2026-12-29T09:57:11+09:00"
     }
    ],
    "marks": [
@@ -10149,6 +10994,12 @@
        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aMXpVRnpBbW1Xc2E1WFN4eThkX3pvOUlmWVUyMXh0UEg0SHdudUFWYlN4X3ZUS0xnTUNXZDIxTHJrdnlBRmtkUW5uTlZ6WnVTSWQ1TUFnaWtZXzR6Rmtabll3WEM?oc=5",
        "source": "Impress Watch",
        "published": "2026-12-08T17:00:00+09:00"
+      },
+      {
+       "title": "Agentic Commerceの社会実装に向けた協業を開始 ～AIに安心して買い物や取引を任せられる未来に向け、新たな購買・決済体験の実現可能性を検証～",
+       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GdWtFNUpZSVhQaVN5R09FbHB6dW9JUVc0elpOWllFdG9GUUpJNzc2dEhKQk9IR25jeHNQemU0S0hReEVTVDZBaXVBZHdWUFZyTzByZU53UlgtNDF0T1lYbGRVZEhNdG1Tbkpn?oc=5",
+       "source": "PR TIMES",
+       "published": "2026-12-08T17:00:00+09:00"
       }
      ]
     },
@@ -10163,8 +11014,8 @@
        "published": "2026-12-10T17:00:00+09:00"
       },
       {
-       "title": "大阪府におけるデータセンター開発プロジェクトへの出資について | 三菱ＵＦＪ信託銀行株式会社のプレスリリース",
-       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05X3pYSGR4dW1mX3FaY1V6blNzZ2dWellSU1JYQ2h2UFFxdS1HNXQ4TzBfOFplQUJkclVGa2ZMVzE3RVZ4RmRMSlhVcFJXQnAwUVl6S1E2UUVjNkY3ZUNDVVd5czNHMV9GbzNB?oc=5",
+       "title": "【新レポート発行】2026年度「人事・退職給付一体サーベイ」の調査結果 | 三菱ＵＦＪ信託銀行株式会社のプレスリリース",
+       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PdWZXNWhEU0NKa1J6LTN1SmRmdjVWNGwzR0QtS1ljSjlxa0kxTkF0MG1JalNHN2EyNk9mX2FHOWJsSzRHQTR6cWNiVVJ5ZnZJT0tWVlc4R0Q5aXVwN3VGbnFXTVVBbXBmOG1n?oc=5",
        "source": "PR TIMES",
        "published": "2026-12-10T17:00:00+09:00"
       }
@@ -10181,9 +11032,9 @@
        "published": "2026-12-16T17:00:00+09:00"
       },
       {
-       "title": "三菱UFJ銀行、2年使っていない口座に年1320円の手数料。「お知らせ」が届いたら引落日までに何をすればいい？（LIMO）",
-       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aaDNUUDRKNmsxZ0huQUw4WHZkdFlMQmZpLWFQb0hQTGxmTEdGNktFLU5DdjJ3ZFQySV9EVVY5OWlPeE15Zzh4NGNkay0tTndnQTk2LUtFNWJwcFktOHNRbDU4LWViTzEzNHgxN3ZRbHFjMGdMRXRkOVNsT2k0Wnc?oc=5",
-       "source": "Yahoo!ニュース",
+       "title": "三菱UFJFG半沢社長が明言、時価総額「世界トップ5」への道筋付ける…開業を控える個人向けデジタルバンク「エムット」の戦略とは？ | 総予測2027",
+       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9qeWhMeUpKNmc1N1U0bndVdnlyRGFIV2JtWk05YlFyNzhmRWR3dHB3Y0s1MVZVVllWRXJOcFRIdGl1MV9ITzRTbThOeHk?oc=5",
+       "source": "ダイヤモンド・オンライン",
        "published": "2026-12-16T17:00:00+09:00"
       }
      ]
@@ -10192,7 +11043,7 @@
    "buzz": [
     {
      "day": "2026-12-23",
-     "count": 11
+     "count": 9
     },
     {
      "day": "2026-12-24",
@@ -10200,7 +11051,7 @@
     },
     {
      "day": "2026-12-25",
-     "count": 10
+     "count": 8
     },
     {
      "day": "2026-12-26",
@@ -10216,7 +11067,7 @@
     },
     {
      "day": "2026-12-29",
-     "count": 3
+     "count": 5
     }
    ]
   },
@@ -10232,25 +11083,25 @@
      "name": "日経平均",
      "code": "^N225",
      "symbol": "^N225",
-     "price": 60563.83,
-     "change": 616.5604687500017,
-     "changePercent": 1.0285046734757353
+     "price": 60755.81,
+     "change": 808.5404687499977,
+     "changePercent": 1.3487527873617537
     },
     {
      "name": "ANA",
      "code": "9202",
      "symbol": "9202.T",
-     "price": 3576.0,
-     "change": 30.0,
-     "changePercent": 0.8460236886632826
+     "price": 3579.0,
+     "change": 33.0,
+     "changePercent": 0.9306260575296108
     },
     {
      "name": "原油 WTI",
      "code": "CL=F",
      "symbol": "CL=F",
-     "price": 80.83,
-     "change": 0.9400006103515608,
-     "changePercent": 1.176618622522307
+     "price": 80.47,
+     "change": 0.5800006103515614,
+     "changePercent": 0.7259990171269342
     }
    ],
    "regions": [
@@ -11715,9 +12566,159 @@
     {
      "date": "11:30",
      "close": 3720.0
+    },
+    {
+     "date": "12:30",
+     "close": 3710.0
+    },
+    {
+     "date": "12:35",
+     "close": 3716.0
+    },
+    {
+     "date": "12:40",
+     "close": 3713.0
+    },
+    {
+     "date": "12:45",
+     "close": 3712.0
+    },
+    {
+     "date": "12:50",
+     "close": 3714.0
+    },
+    {
+     "date": "12:55",
+     "close": 3716.0
+    },
+    {
+     "date": "13:00",
+     "close": 3714.0
+    },
+    {
+     "date": "13:05",
+     "close": 3715.0
+    },
+    {
+     "date": "13:10",
+     "close": 3715.0
+    },
+    {
+     "date": "13:15",
+     "close": 3711.0
+    },
+    {
+     "date": "13:20",
+     "close": 3713.0
+    },
+    {
+     "date": "13:25",
+     "close": 3710.0
+    },
+    {
+     "date": "13:30",
+     "close": 3713.0
+    },
+    {
+     "date": "13:35",
+     "close": 3714.0
+    },
+    {
+     "date": "13:40",
+     "close": 3712.0
+    },
+    {
+     "date": "13:45",
+     "close": 3713.0
+    },
+    {
+     "date": "13:50",
+     "close": 3710.0
+    },
+    {
+     "date": "13:55",
+     "close": 3709.0
+    },
+    {
+     "date": "14:00",
+     "close": 3709.0
+    },
+    {
+     "date": "14:05",
+     "close": 3711.0
+    },
+    {
+     "date": "14:10",
+     "close": 3715.0
+    },
+    {
+     "date": "14:15",
+     "close": 3715.0
+    },
+    {
+     "date": "14:20",
+     "close": 3711.0
+    },
+    {
+     "date": "14:25",
+     "close": 3713.0
+    },
+    {
+     "date": "14:30",
+     "close": 3708.0
+    },
+    {
+     "date": "14:35",
+     "close": 3709.0
+    },
+    {
+     "date": "14:40",
+     "close": 3710.0
+    },
+    {
+     "date": "14:45",
+     "close": 3709.0
+    },
+    {
+     "date": "14:50",
+     "close": 3704.0
+    },
+    {
+     "date": "14:55",
+     "close": 3704.0
+    },
+    {
+     "date": "15:00",
+     "close": 3707.0
+    },
+    {
+     "date": "15:05",
+     "close": 3709.0
+    },
+    {
+     "date": "15:10",
+     "close": 3709.0
+    },
+    {
+     "date": "15:15",
+     "close": 3710.0
+    },
+    {
+     "date": "15:20",
+     "close": 3712.0
+    },
+    {
+     "date": "15:30",
+     "close": 3720.0
     }
    ],
    "news": [
+    {
+     "title": "【女子サッカー】8強進出！日本航空 地元・兵庫勢に完封勝利 序盤に2ゴール 全日本高校女子サッカー選手権 山梨",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNUVkVTRZT0U4aHhUSHdsVDdnb3BwaW5sb05lTl85S25MbU45OEE1SjR5RlpJQkdLaGgzX3ZqYlFpM2RyTGZWWm5JUHVwa0IzUURiN0RHSUhxbUN1VTRsd3RiUzlhbXl3RnE4dFNzZS1KRVRSbVlVQWlrN053STBwM1FaWWJRUQ?oc=5",
+     "source": "日テレNEWS NNN",
+     "published": "2026-12-29T16:36:03+09:00"
+    },
     {
      "title": "ＪＡＬが江戸前すしの機内食、北京発羽田行きビジネスクラスで…中国人好みに酸味抑えて日中友好に",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRYzhBZzBZcm1WSW1XdEVIdWw5bmJjdlBHNDZuY3ZuSk04a19oY3Y3SVFVQ2xFQzN2Wkc2dTJFRzNGTGNOdlpaYlFfTHlSYTlyVVdVLThnU1J3RG4wRGl4cWxwaEs?oc=5",
@@ -11728,12 +12729,6 @@
      "title": "【高校ラグビー】鹿児島実が日本航空石川に雪辱果たせず 初戦で敗退",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDZUFaYlkydFhPM1ZhNnVZZ0NLOV8wQzZNZGdjZ0ZUX1p3Q2VPTFlPZndSQm9sSXk5U1hPVzRXWlVNalNhN0JqSjY4ZnF2ZXktZmZLUEJR?oc=5",
      "source": "西日本新聞me",
-     "published": "2026-12-28T06:00:00+09:00"
-    },
-    {
-     "title": "ラグビー全国高校大会 鹿児島実、初戦で涙 日本航空石川に5－63 終盤、意地の１トライ",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xOVp1MmZ5dDJuWEU5bnRKSVhFbE1XLXRDNk1ST2oxOFk1aWJVUXpZS1BSVVliT0NWanZKbi12eU5aVkRTQ0tpWWRvclY3RmV2eUxUYWt5RQ?oc=5",
-     "source": "南日本新聞",
      "published": "2026-12-28T06:00:00+09:00"
     }
    ],
@@ -11779,9 +12774,9 @@
        "published": "2026-12-11T17:00:00+09:00"
       },
       {
-       "title": "【宮崎】（共同リリース）宮崎県宮崎市にて「2026年度JALアスリート強化講座in宮崎」を開催｜エリアニュース｜JAL企業サイト",
-       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yMmZTS0gtbE9YZkozQ3F2YTNBTVBjRVI1VVlSdElMbXhodjY0SmJoSHZjZ2JqbllVemFWYThjQklwWXNTNmJIM0FCREppUFNQTW44VnZWQkN6aEtlNkVPb0t3eUtGMkRLeGhjSWdjMA?oc=5",
-       "source": "日本航空",
+       "title": "JAL、モバイルバッテリーの持ち込み制限強化へ “容量上限引き下げ”判断の経緯",
+       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MTnZuZWpxUFJUd1RMdkNEWXIwdWFXZExwazVWNGpIc2ZGT294LW90eWo4US1Dcmt0UUJHcThiR2s2YlFiSW5uMl9WZmdhdm9OaEg2QVJvSF9veVVlUk5vR2pUUDB3TmlCMVE?oc=5",
+       "source": "ITmedia",
        "published": "2026-12-11T17:00:00+09:00"
       }
      ]
@@ -11808,7 +12803,7 @@
    "buzz": [
     {
      "day": "2026-12-23",
-     "count": 11
+     "count": 9
     },
     {
      "day": "2026-12-24",
@@ -11816,15 +12811,15 @@
     },
     {
      "day": "2026-12-25",
-     "count": 8
+     "count": 7
     },
     {
      "day": "2026-12-26",
-     "count": 8
+     "count": 6
     },
     {
      "day": "2026-12-27",
-     "count": 13
+     "count": 12
     },
     {
      "day": "2026-12-28",
@@ -11832,7 +12827,7 @@
     },
     {
      "day": "2026-12-29",
-     "count": 0
+     "count": 1
     }
    ]
   },
@@ -11848,33 +12843,33 @@
      "name": "日経平均",
      "code": "^N225",
      "symbol": "^N225",
-     "price": 60563.83,
-     "change": 616.5604687500017,
-     "changePercent": 1.0285046734757353
+     "price": 60755.81,
+     "change": 808.5404687499977,
+     "changePercent": 1.3487527873617537
     },
     {
      "name": "ユニ・チャーム",
      "code": "8113",
      "symbol": "8113.T",
-     "price": 1030.0,
-     "change": -19.0,
-     "changePercent": -1.811248808388942
+     "price": 1026.5,
+     "change": -22.5,
+     "changePercent": -2.144899904671115
     },
     {
      "name": "花王",
      "code": "4452",
      "symbol": "4452.T",
-     "price": 4022.0,
-     "change": -68.0,
-     "changePercent": -1.6625916870415647
+     "price": 4024.0,
+     "change": -66.0,
+     "changePercent": -1.6136919315403422
     }
    ],
    "regions": [
     "china"
    ],
-   "price": 2190.5,
-   "change": -34.5,
-   "changePercent": -1.550561797752809,
+   "price": 2183.5,
+   "change": -41.5,
+   "changePercent": -1.8651685393258428,
    "currency": "JPY",
    "history": [
     {
@@ -11985,12 +12980,12 @@
     {
      "date": "12/29",
      "day": "2026-12-29",
-     "close": 2190.5
+     "close": 2183.5
     }
    ],
    "move": {
-    "ratio": 1.77,
-    "rank": 54,
+    "ratio": 2.13,
+    "rank": 41,
     "days": 242
    },
    "year": [
@@ -13207,7 +14202,7 @@
     {
      "date": "12/29",
      "day": "2026-12-29",
-     "close": 2190.5
+     "close": 2183.5
     }
    ],
    "intraday": [
@@ -13334,6 +14329,150 @@
     {
      "date": "11:30",
      "close": 2190.5
+    },
+    {
+     "date": "12:30",
+     "close": 2188.0
+    },
+    {
+     "date": "12:35",
+     "close": 2191.0
+    },
+    {
+     "date": "12:40",
+     "close": 2194.0
+    },
+    {
+     "date": "12:45",
+     "close": 2191.5
+    },
+    {
+     "date": "12:50",
+     "close": 2191.0
+    },
+    {
+     "date": "12:55",
+     "close": 2191.5
+    },
+    {
+     "date": "13:00",
+     "close": 2191.5
+    },
+    {
+     "date": "13:05",
+     "close": 2192.0
+    },
+    {
+     "date": "13:10",
+     "close": 2191.5
+    },
+    {
+     "date": "13:15",
+     "close": 2190.5
+    },
+    {
+     "date": "13:20",
+     "close": 2190.0
+    },
+    {
+     "date": "13:25",
+     "close": 2191.0
+    },
+    {
+     "date": "13:30",
+     "close": 2192.5
+    },
+    {
+     "date": "13:35",
+     "close": 2192.5
+    },
+    {
+     "date": "13:40",
+     "close": 2192.0
+    },
+    {
+     "date": "13:45",
+     "close": 2192.5
+    },
+    {
+     "date": "13:50",
+     "close": 2192.5
+    },
+    {
+     "date": "13:55",
+     "close": 2192.0
+    },
+    {
+     "date": "14:00",
+     "close": 2192.0
+    },
+    {
+     "date": "14:05",
+     "close": 2192.0
+    },
+    {
+     "date": "14:10",
+     "close": 2192.5
+    },
+    {
+     "date": "14:15",
+     "close": 2193.5
+    },
+    {
+     "date": "14:20",
+     "close": 2193.0
+    },
+    {
+     "date": "14:25",
+     "close": 2189.0
+    },
+    {
+     "date": "14:30",
+     "close": 2188.0
+    },
+    {
+     "date": "14:35",
+     "close": 2186.0
+    },
+    {
+     "date": "14:40",
+     "close": 2185.0
+    },
+    {
+     "date": "14:45",
+     "close": 2185.0
+    },
+    {
+     "date": "14:50",
+     "close": 2184.0
+    },
+    {
+     "date": "14:55",
+     "close": 2184.5
+    },
+    {
+     "date": "15:00",
+     "close": 2184.0
+    },
+    {
+     "date": "15:05",
+     "close": 2184.5
+    },
+    {
+     "date": "15:10",
+     "close": 2186.5
+    },
+    {
+     "date": "15:15",
+     "close": 2186.5
+    },
+    {
+     "date": "15:20",
+     "close": 2189.0
+    },
+    {
+     "date": "15:30",
+     "close": 2183.5
     }
    ],
    "news": [
@@ -13412,20 +14551,14 @@
      ]
     },
     {
-     "date": "12/25",
-     "change": 1.57,
+     "date": "12/29",
+     "change": -1.87,
      "news": [
       {
-       "title": "ポケットステッカードールのスパ 無料オンラインゲーム",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10cF9VakR0TjVNeDJGTkxxSTdGb05xMWxkLVl3ZVZFTlcxU2NjX1NfRVFVNEdGNlFJdURrbDUxVEpDZS1iM3pXTW9vczZfZ2dBRkYyTFdfOW5HS2M?oc=5",
-       "source": "FRVR",
-       "published": "2026-12-25T11:03:08+09:00"
-      },
-      {
-       "title": "テノ．ホールディングス[7037]：（開示事項の経過）ピジョンハーツ株式会社の株式取得（子会社化） の実行日確定に関するお知らせ 2026年12月24日(適時開示) ：日経会社情報DIGITAL",
-       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iVk4wckVRZG4tM0ZCUTBVYzRoc0QtdktUai1ScDNEeHpDUGF6RUhFdzRaQ1RORE9NNmdfd3JtdHl1T2hpcWlJclVqemFRdURLT2pTdU1xcm5Rek13bmVPakxnNi1IUEJ0VkE?oc=5",
+       "title": "ピジョン[7956]の株価・株主優待など。",
+       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12LUpGNVdrN1V3YWx0cTQ1MWRQM2FxODFKNE01VXR1dnJuVG9Ja3paazRkc3Q3UkEwSjRDS2N2RDZYT2Z3bkc2clFIdXk4MHprdWs4U01iUlpxZw?oc=5",
        "source": "日本経済新聞",
-       "published": "2026-12-24T18:00:00+09:00"
+       "published": "2026-12-29T09:28:53+09:00"
       }
      ]
     }
@@ -13473,34 +14606,34 @@
      "name": "日経平均",
      "code": "^N225",
      "symbol": "^N225",
-     "price": 60563.83,
-     "change": 616.5604687500017,
-     "changePercent": 1.0285046734757353
+     "price": 60755.81,
+     "change": 808.5404687499977,
+     "changePercent": 1.3487527873617537
     },
     {
      "name": "第一三共",
      "code": "4568",
      "symbol": "4568.T",
-     "price": 3031.0,
-     "change": -22.0,
-     "changePercent": -0.7206026858827383
+     "price": 3015.0,
+     "change": -38.0,
+     "changePercent": -1.2446773665247297
     },
     {
      "name": "武田薬品",
      "code": "4502",
      "symbol": "4502.T",
-     "price": 7030.0,
-     "change": 19.0,
-     "changePercent": 0.27100271002710025
+     "price": 6996.0,
+     "change": -15.0,
+     "changePercent": -0.21394950791613182
     }
    ],
    "regions": [
     "china",
     "europe"
    ],
-   "price": 1974.5,
-   "change": -2.5,
-   "changePercent": -0.12645422357106728,
+   "price": 1958.0,
+   "change": -19.0,
+   "changePercent": -0.9610520991401114,
    "currency": "JPY",
    "history": [
     {
@@ -13611,12 +14744,12 @@
     {
      "date": "12/29",
      "day": "2026-12-29",
-     "close": 1974.5
+     "close": 1958.0
     }
    ],
    "move": {
-    "ratio": 0.13,
-    "rank": 216,
+    "ratio": 0.97,
+    "rank": 125,
     "days": 242
    },
    "year": [
@@ -14833,7 +15966,7 @@
     {
      "date": "12/29",
      "day": "2026-12-29",
-     "close": 1974.5
+     "close": 1958.0
     }
    ],
    "intraday": [
@@ -14956,6 +16089,150 @@
     {
      "date": "11:30",
      "close": 1974.5
+    },
+    {
+     "date": "12:30",
+     "close": 1965.5
+    },
+    {
+     "date": "12:35",
+     "close": 1965.0
+    },
+    {
+     "date": "12:40",
+     "close": 1964.5
+    },
+    {
+     "date": "12:45",
+     "close": 1960.5
+    },
+    {
+     "date": "12:50",
+     "close": 1957.5
+    },
+    {
+     "date": "12:55",
+     "close": 1957.5
+    },
+    {
+     "date": "13:00",
+     "close": 1956.5
+    },
+    {
+     "date": "13:05",
+     "close": 1955.0
+    },
+    {
+     "date": "13:10",
+     "close": 1954.0
+    },
+    {
+     "date": "13:15",
+     "close": 1953.0
+    },
+    {
+     "date": "13:20",
+     "close": 1954.5
+    },
+    {
+     "date": "13:25",
+     "close": 1955.0
+    },
+    {
+     "date": "13:30",
+     "close": 1955.5
+    },
+    {
+     "date": "13:35",
+     "close": 1955.0
+    },
+    {
+     "date": "13:40",
+     "close": 1955.0
+    },
+    {
+     "date": "13:45",
+     "close": 1955.0
+    },
+    {
+     "date": "13:50",
+     "close": 1954.5
+    },
+    {
+     "date": "13:55",
+     "close": 1954.0
+    },
+    {
+     "date": "14:00",
+     "close": 1953.5
+    },
+    {
+     "date": "14:05",
+     "close": 1954.5
+    },
+    {
+     "date": "14:10",
+     "close": 1953.0
+    },
+    {
+     "date": "14:15",
+     "close": 1954.0
+    },
+    {
+     "date": "14:20",
+     "close": 1953.5
+    },
+    {
+     "date": "14:25",
+     "close": 1953.0
+    },
+    {
+     "date": "14:30",
+     "close": 1952.0
+    },
+    {
+     "date": "14:35",
+     "close": 1950.5
+    },
+    {
+     "date": "14:40",
+     "close": 1949.5
+    },
+    {
+     "date": "14:45",
+     "close": 1952.5
+    },
+    {
+     "date": "14:50",
+     "close": 1951.0
+    },
+    {
+     "date": "14:55",
+     "close": 1954.0
+    },
+    {
+     "date": "15:00",
+     "close": 1954.0
+    },
+    {
+     "date": "15:05",
+     "close": 1956.0
+    },
+    {
+     "date": "15:10",
+     "close": 1957.0
+    },
+    {
+     "date": "15:15",
+     "close": 1959.5
+    },
+    {
+     "date": "15:20",
+     "close": 1957.0
+    },
+    {
+     "date": "15:30",
+     "close": 1958.0
     }
    ],
    "news": [
@@ -15057,7 +16334,7 @@
     },
     {
      "day": "2026-12-25",
-     "count": 2
+     "count": 3
     },
     {
      "day": "2026-12-26",
@@ -15089,33 +16366,33 @@
      "name": "日経平均",
      "code": "^N225",
      "symbol": "^N225",
-     "price": 60563.83,
-     "change": 616.5604687500017,
-     "changePercent": 1.0285046734757353
+     "price": 60755.81,
+     "change": 808.5404687499977,
+     "changePercent": 1.3487527873617537
     },
     {
      "name": "任天堂",
      "code": "7974",
      "symbol": "7974.T",
-     "price": 9557.0,
-     "change": 151.0,
-     "changePercent": 1.605358281947693
+     "price": 9548.0,
+     "change": 142.0,
+     "changePercent": 1.5096746757388901
     },
     {
      "name": "パナソニック",
      "code": "6752",
      "symbol": "6752.T",
-     "price": 2984.5,
-     "change": 62.5,
-     "changePercent": 2.138945927446954
+     "price": 3000.0,
+     "change": 78.0,
+     "changePercent": 2.6694045174537986
     }
    ],
    "regions": [
     "us"
    ],
-   "price": 4273.0,
-   "change": 40.0,
-   "changePercent": 0.9449562957713206,
+   "price": 4261.0,
+   "change": 28.0,
+   "changePercent": 0.6614694070399244,
    "currency": "JPY",
    "history": [
     {
@@ -15226,12 +16503,12 @@
     {
      "date": "12/29",
      "day": "2026-12-29",
-     "close": 4273.0
+     "close": 4261.0
     }
    ],
    "move": {
-    "ratio": 0.75,
-    "rank": 144,
+    "ratio": 0.52,
+    "rank": 175,
     "days": 242
    },
    "year": [
@@ -16448,7 +17725,7 @@
     {
      "date": "12/29",
      "day": "2026-12-29",
-     "close": 4273.0
+     "close": 4261.0
     }
    ],
    "intraday": [
@@ -16575,6 +17852,150 @@
     {
      "date": "11:30",
      "close": 4273.0
+    },
+    {
+     "date": "12:30",
+     "close": 4279.0
+    },
+    {
+     "date": "12:35",
+     "close": 4287.0
+    },
+    {
+     "date": "12:40",
+     "close": 4284.0
+    },
+    {
+     "date": "12:45",
+     "close": 4285.0
+    },
+    {
+     "date": "12:50",
+     "close": 4285.0
+    },
+    {
+     "date": "12:55",
+     "close": 4288.0
+    },
+    {
+     "date": "13:00",
+     "close": 4288.0
+    },
+    {
+     "date": "13:05",
+     "close": 4288.0
+    },
+    {
+     "date": "13:10",
+     "close": 4283.0
+    },
+    {
+     "date": "13:15",
+     "close": 4285.0
+    },
+    {
+     "date": "13:20",
+     "close": 4284.0
+    },
+    {
+     "date": "13:25",
+     "close": 4284.0
+    },
+    {
+     "date": "13:30",
+     "close": 4285.0
+    },
+    {
+     "date": "13:35",
+     "close": 4282.0
+    },
+    {
+     "date": "13:40",
+     "close": 4282.0
+    },
+    {
+     "date": "13:45",
+     "close": 4279.0
+    },
+    {
+     "date": "13:50",
+     "close": 4276.0
+    },
+    {
+     "date": "13:55",
+     "close": 4274.0
+    },
+    {
+     "date": "14:00",
+     "close": 4280.0
+    },
+    {
+     "date": "14:05",
+     "close": 4282.0
+    },
+    {
+     "date": "14:10",
+     "close": 4286.0
+    },
+    {
+     "date": "14:15",
+     "close": 4284.0
+    },
+    {
+     "date": "14:20",
+     "close": 4282.0
+    },
+    {
+     "date": "14:25",
+     "close": 4277.0
+    },
+    {
+     "date": "14:30",
+     "close": 4275.0
+    },
+    {
+     "date": "14:35",
+     "close": 4276.0
+    },
+    {
+     "date": "14:40",
+     "close": 4276.0
+    },
+    {
+     "date": "14:45",
+     "close": 4277.0
+    },
+    {
+     "date": "14:50",
+     "close": 4273.0
+    },
+    {
+     "date": "14:55",
+     "close": 4273.0
+    },
+    {
+     "date": "15:00",
+     "close": 4271.0
+    },
+    {
+     "date": "15:05",
+     "close": 4272.0
+    },
+    {
+     "date": "15:10",
+     "close": 4278.0
+    },
+    {
+     "date": "15:15",
+     "close": 4281.0
+    },
+    {
+     "date": "15:20",
+     "close": 4282.0
+    },
+    {
+     "date": "15:30",
+     "close": 4261.0
     }
    ],
    "news": [
@@ -16714,17 +18135,17 @@
      "name": "銀",
      "code": "SI=F",
      "symbol": "SI=F",
-     "price": 42.425,
-     "change": 0.8719985961914034,
-     "changePercent": 2.0985213263354767
+     "price": 42.745,
+     "change": 1.1919985961914037,
+     "changePercent": 2.8686221353968175
     },
     {
      "name": "ドル指数",
      "code": "DX-Y.NYB",
      "symbol": "DX-Y.NYB",
-     "price": 106.445,
-     "change": 0.04499847412108693,
-     "changePercent": 0.04229179837947867
+     "price": 106.458,
+     "change": 0.05799847412109216,
+     "changePercent": 0.054509843317046947
     },
     {
      "name": "米10年金利",
@@ -16738,18 +18159,18 @@
      "name": "純金上場信託",
      "code": "1540",
      "symbol": "1540.T",
-     "price": 17500.0,
-     "change": 60.0,
-     "changePercent": 0.34403669724770647
+     "price": 17545.0,
+     "change": 105.0,
+     "changePercent": 0.6020642201834863
     }
    ],
    "regions": [
     "mideast",
     "us"
    ],
-   "price": 3619.9,
-   "change": 16.79990234375009,
-   "changePercent": 0.4662624375791868,
+   "price": 3627.6,
+   "change": 24.49990234374991,
+   "changePercent": 0.6799672970419735,
    "currency": "USD",
    "history": [
     {
@@ -16855,12 +18276,12 @@
     {
      "date": "12/29",
      "day": "2026-12-29",
-     "close": 3619.89990234375
+     "close": 3627.60009765625
     }
    ],
    "move": {
-    "ratio": 0.46,
-    "rank": 186,
+    "ratio": 0.67,
+    "rank": 163,
     "days": 251
    },
    "year": [
@@ -18122,1050 +19543,156 @@
     {
      "date": "12/29",
      "day": "2026-12-29",
-     "close": 3619.89990234375
+     "close": 3627.60009765625
     }
    ],
    "intraday": [
     {
      "date": "14:00",
-     "close": 3625.5
+     "close": 3619.10009765625
     },
     {
      "date": "14:05",
-     "close": 3627.199951171875
+     "close": 3619.10009765625
     },
     {
      "date": "14:10",
-     "close": 3624.0
-    },
-    {
-     "date": "14:15",
-     "close": 3620.0
-    },
-    {
-     "date": "14:20",
-     "close": 3619.60009765625
-    },
-    {
-     "date": "14:25",
-     "close": 3616.5
-    },
-    {
-     "date": "14:30",
-     "close": 3611.5
-    },
-    {
-     "date": "14:35",
-     "close": 3615.199951171875
-    },
-    {
-     "date": "14:40",
-     "close": 3618.39990234375
-    },
-    {
-     "date": "14:45",
-     "close": 3617.800048828125
-    },
-    {
-     "date": "14:50",
-     "close": 3617.10009765625
-    },
-    {
-     "date": "14:55",
-     "close": 3618.300048828125
-    },
-    {
-     "date": "15:00",
-     "close": 3619.699951171875
-    },
-    {
-     "date": "15:05",
-     "close": 3620.39990234375
-    },
-    {
-     "date": "15:10",
-     "close": 3618.60009765625
-    },
-    {
-     "date": "15:15",
-     "close": 3618.0
-    },
-    {
-     "date": "15:20",
-     "close": 3620.10009765625
-    },
-    {
-     "date": "15:25",
-     "close": 3619.300048828125
-    },
-    {
-     "date": "15:30",
-     "close": 3618.300048828125
-    },
-    {
-     "date": "15:35",
-     "close": 3617.5
-    },
-    {
-     "date": "15:40",
-     "close": 3621.39990234375
-    },
-    {
-     "date": "15:45",
-     "close": 3622.199951171875
-    },
-    {
-     "date": "15:50",
      "close": 3618.5
     },
     {
-     "date": "15:55",
-     "close": 3616.89990234375
+     "date": "14:15",
+     "close": 3615.60009765625
     },
     {
-     "date": "16:00",
-     "close": 3617.800048828125
+     "date": "14:20",
+     "close": 3616.0
     },
     {
-     "date": "16:05",
-     "close": 3616.5
+     "date": "14:25",
+     "close": 3617.60009765625
     },
     {
-     "date": "16:10",
-     "close": 3614.60009765625
-    },
-    {
-     "date": "16:15",
-     "close": 3612.10009765625
-    },
-    {
-     "date": "16:20",
-     "close": 3614.5
-    },
-    {
-     "date": "16:25",
-     "close": 3612.0
-    },
-    {
-     "date": "16:30",
-     "close": 3610.699951171875
-    },
-    {
-     "date": "16:35",
-     "close": 3607.199951171875
-    },
-    {
-     "date": "16:40",
-     "close": 3605.800048828125
-    },
-    {
-     "date": "16:45",
-     "close": 3606.199951171875
-    },
-    {
-     "date": "16:50",
-     "close": 3606.0
-    },
-    {
-     "date": "16:55",
-     "close": 3607.800048828125
-    },
-    {
-     "date": "17:00",
-     "close": 3609.10009765625
-    },
-    {
-     "date": "17:05",
-     "close": 3610.699951171875
-    },
-    {
-     "date": "17:10",
-     "close": 3611.60009765625
-    },
-    {
-     "date": "17:15",
-     "close": 3613.0
-    },
-    {
-     "date": "17:20",
-     "close": 3611.699951171875
-    },
-    {
-     "date": "17:25",
-     "close": 3611.5
-    },
-    {
-     "date": "17:30",
-     "close": 3611.10009765625
-    },
-    {
-     "date": "17:35",
-     "close": 3611.5
-    },
-    {
-     "date": "17:40",
-     "close": 3616.199951171875
-    },
-    {
-     "date": "17:45",
-     "close": 3614.89990234375
-    },
-    {
-     "date": "17:50",
-     "close": 3617.89990234375
-    },
-    {
-     "date": "17:55",
-     "close": 3613.199951171875
-    },
-    {
-     "date": "18:00",
-     "close": 3613.39990234375
-    },
-    {
-     "date": "18:05",
-     "close": 3613.5
-    },
-    {
-     "date": "18:10",
-     "close": 3613.89990234375
-    },
-    {
-     "date": "18:15",
-     "close": 3614.699951171875
-    },
-    {
-     "date": "18:20",
-     "close": 3616.5
-    },
-    {
-     "date": "18:25",
-     "close": 3616.60009765625
-    },
-    {
-     "date": "18:30",
-     "close": 3616.800048828125
-    },
-    {
-     "date": "18:35",
-     "close": 3613.199951171875
-    },
-    {
-     "date": "18:40",
-     "close": 3613.89990234375
-    },
-    {
-     "date": "18:45",
-     "close": 3616.10009765625
-    },
-    {
-     "date": "18:50",
-     "close": 3617.699951171875
-    },
-    {
-     "date": "18:55",
-     "close": 3617.10009765625
-    },
-    {
-     "date": "19:00",
-     "close": 3616.5
-    },
-    {
-     "date": "19:05",
-     "close": 3616.10009765625
-    },
-    {
-     "date": "19:10",
-     "close": 3613.300048828125
-    },
-    {
-     "date": "19:15",
-     "close": 3614.60009765625
-    },
-    {
-     "date": "19:20",
-     "close": 3615.5
-    },
-    {
-     "date": "19:25",
-     "close": 3613.800048828125
-    },
-    {
-     "date": "19:30",
-     "close": 3611.300048828125
-    },
-    {
-     "date": "19:35",
-     "close": 3610.800048828125
-    },
-    {
-     "date": "19:40",
-     "close": 3612.300048828125
-    },
-    {
-     "date": "19:45",
-     "close": 3610.60009765625
-    },
-    {
-     "date": "19:50",
-     "close": 3612.5
-    },
-    {
-     "date": "19:55",
-     "close": 3613.699951171875
-    },
-    {
-     "date": "20:00",
-     "close": 3613.199951171875
-    },
-    {
-     "date": "20:05",
-     "close": 3612.5
-    },
-    {
-     "date": "20:10",
-     "close": 3611.60009765625
-    },
-    {
-     "date": "20:15",
-     "close": 3612.10009765625
-    },
-    {
-     "date": "20:20",
-     "close": 3611.300048828125
-    },
-    {
-     "date": "20:25",
-     "close": 3610.39990234375
-    },
-    {
-     "date": "20:30",
-     "close": 3611.10009765625
-    },
-    {
-     "date": "20:35",
-     "close": 3611.60009765625
-    },
-    {
-     "date": "20:40",
-     "close": 3609.89990234375
-    },
-    {
-     "date": "20:45",
-     "close": 3610.800048828125
-    },
-    {
-     "date": "20:50",
-     "close": 3610.0
-    },
-    {
-     "date": "20:55",
-     "close": 3609.5
-    },
-    {
-     "date": "21:00",
-     "close": 3612.800048828125
-    },
-    {
-     "date": "21:05",
-     "close": 3609.39990234375
-    },
-    {
-     "date": "21:10",
-     "close": 3607.199951171875
-    },
-    {
-     "date": "21:15",
-     "close": 3606.300048828125
-    },
-    {
-     "date": "21:20",
-     "close": 3609.300048828125
-    },
-    {
-     "date": "21:25",
-     "close": 3606.199951171875
-    },
-    {
-     "date": "21:30",
-     "close": 3608.0
-    },
-    {
-     "date": "21:35",
-     "close": 3604.60009765625
-    },
-    {
-     "date": "21:40",
-     "close": 3604.60009765625
-    },
-    {
-     "date": "21:45",
-     "close": 3604.89990234375
-    },
-    {
-     "date": "21:50",
-     "close": 3609.10009765625
-    },
-    {
-     "date": "21:55",
-     "close": 3609.699951171875
-    },
-    {
-     "date": "22:00",
-     "close": 3605.199951171875
-    },
-    {
-     "date": "22:05",
-     "close": 3602.60009765625
-    },
-    {
-     "date": "22:10",
-     "close": 3604.0
-    },
-    {
-     "date": "22:15",
-     "close": 3601.89990234375
-    },
-    {
-     "date": "22:20",
-     "close": 3600.800048828125
-    },
-    {
-     "date": "22:25",
-     "close": 3596.699951171875
-    },
-    {
-     "date": "22:30",
-     "close": 3598.89990234375
-    },
-    {
-     "date": "22:35",
-     "close": 3603.39990234375
-    },
-    {
-     "date": "22:40",
-     "close": 3603.699951171875
-    },
-    {
-     "date": "22:45",
-     "close": 3600.39990234375
-    },
-    {
-     "date": "22:50",
-     "close": 3600.39990234375
-    },
-    {
-     "date": "22:55",
-     "close": 3604.60009765625
-    },
-    {
-     "date": "23:00",
-     "close": 3608.0
-    },
-    {
-     "date": "23:05",
-     "close": 3607.89990234375
-    },
-    {
-     "date": "23:10",
-     "close": 3610.699951171875
-    },
-    {
-     "date": "23:15",
-     "close": 3610.89990234375
-    },
-    {
-     "date": "23:20",
-     "close": 3608.0
-    },
-    {
-     "date": "23:25",
-     "close": 3605.0
-    },
-    {
-     "date": "23:30",
-     "close": 3598.5
-    },
-    {
-     "date": "23:35",
-     "close": 3598.89990234375
-    },
-    {
-     "date": "23:40",
-     "close": 3597.699951171875
-    },
-    {
-     "date": "23:45",
-     "close": 3597.39990234375
-    },
-    {
-     "date": "23:50",
-     "close": 3598.5
-    },
-    {
-     "date": "23:55",
-     "close": 3601.10009765625
-    },
-    {
-     "date": "00:00",
-     "close": 3606.5
-    },
-    {
-     "date": "00:05",
-     "close": 3604.60009765625
-    },
-    {
-     "date": "00:10",
-     "close": 3607.800048828125
-    },
-    {
-     "date": "00:15",
-     "close": 3605.60009765625
-    },
-    {
-     "date": "00:20",
-     "close": 3604.5
-    },
-    {
-     "date": "00:25",
-     "close": 3602.89990234375
-    },
-    {
-     "date": "00:30",
-     "close": 3610.60009765625
-    },
-    {
-     "date": "00:35",
-     "close": 3608.60009765625
-    },
-    {
-     "date": "00:40",
-     "close": 3605.5
-    },
-    {
-     "date": "00:45",
-     "close": 3601.89990234375
-    },
-    {
-     "date": "00:50",
-     "close": 3604.60009765625
-    },
-    {
-     "date": "00:55",
-     "close": 3609.0
-    },
-    {
-     "date": "01:00",
-     "close": 3609.199951171875
-    },
-    {
-     "date": "01:05",
-     "close": 3607.60009765625
-    },
-    {
-     "date": "01:10",
-     "close": 3606.699951171875
-    },
-    {
-     "date": "01:15",
-     "close": 3606.300048828125
-    },
-    {
-     "date": "01:20",
-     "close": 3604.60009765625
-    },
-    {
-     "date": "01:25",
-     "close": 3601.89990234375
-    },
-    {
-     "date": "01:30",
-     "close": 3599.699951171875
-    },
-    {
-     "date": "01:35",
-     "close": 3598.800048828125
-    },
-    {
-     "date": "01:40",
-     "close": 3599.800048828125
-    },
-    {
-     "date": "01:45",
-     "close": 3605.199951171875
-    },
-    {
-     "date": "01:50",
-     "close": 3603.5
-    },
-    {
-     "date": "01:55",
-     "close": 3603.300048828125
-    },
-    {
-     "date": "02:00",
-     "close": 3602.699951171875
-    },
-    {
-     "date": "02:05",
-     "close": 3602.5
-    },
-    {
-     "date": "02:10",
-     "close": 3603.5
-    },
-    {
-     "date": "02:15",
-     "close": 3601.800048828125
-    },
-    {
-     "date": "02:20",
-     "close": 3602.39990234375
-    },
-    {
-     "date": "02:25",
-     "close": 3602.89990234375
-    },
-    {
-     "date": "02:30",
-     "close": 3601.699951171875
-    },
-    {
-     "date": "02:35",
-     "close": 3600.800048828125
-    },
-    {
-     "date": "02:40",
-     "close": 3600.800048828125
-    },
-    {
-     "date": "02:45",
-     "close": 3602.39990234375
-    },
-    {
-     "date": "02:50",
-     "close": 3603.89990234375
-    },
-    {
-     "date": "02:55",
-     "close": 3601.5
-    },
-    {
-     "date": "03:00",
-     "close": 3598.60009765625
-    },
-    {
-     "date": "03:05",
-     "close": 3600.199951171875
-    },
-    {
-     "date": "03:10",
-     "close": 3602.300048828125
-    },
-    {
-     "date": "03:15",
-     "close": 3603.300048828125
-    },
-    {
-     "date": "03:20",
-     "close": 3603.60009765625
-    },
-    {
-     "date": "03:25",
-     "close": 3603.10009765625
-    },
-    {
-     "date": "03:30",
-     "close": 3598.60009765625
-    },
-    {
-     "date": "03:35",
-     "close": 3599.699951171875
-    },
-    {
-     "date": "03:40",
-     "close": 3599.699951171875
-    },
-    {
-     "date": "03:45",
-     "close": 3596.300048828125
-    },
-    {
-     "date": "03:50",
-     "close": 3598.300048828125
-    },
-    {
-     "date": "03:55",
-     "close": 3600.800048828125
-    },
-    {
-     "date": "04:00",
-     "close": 3599.89990234375
-    },
-    {
-     "date": "04:05",
-     "close": 3603.199951171875
-    },
-    {
-     "date": "04:10",
-     "close": 3602.89990234375
-    },
-    {
-     "date": "04:15",
-     "close": 3605.89990234375
-    },
-    {
-     "date": "04:20",
-     "close": 3604.5
-    },
-    {
-     "date": "04:25",
-     "close": 3600.800048828125
-    },
-    {
-     "date": "04:30",
-     "close": 3601.800048828125
-    },
-    {
-     "date": "04:35",
-     "close": 3602.300048828125
-    },
-    {
-     "date": "04:40",
-     "close": 3600.699951171875
-    },
-    {
-     "date": "04:45",
-     "close": 3602.10009765625
-    },
-    {
-     "date": "04:50",
-     "close": 3603.199951171875
-    },
-    {
-     "date": "04:55",
-     "close": 3603.60009765625
-    },
-    {
-     "date": "05:00",
-     "close": 3604.10009765625
-    },
-    {
-     "date": "05:05",
-     "close": 3603.300048828125
-    },
-    {
-     "date": "05:10",
-     "close": 3605.60009765625
-    },
-    {
-     "date": "05:15",
-     "close": 3603.60009765625
-    },
-    {
-     "date": "05:20",
-     "close": 3604.800048828125
-    },
-    {
-     "date": "05:25",
-     "close": 3604.300048828125
-    },
-    {
-     "date": "05:30",
-     "close": 3604.89990234375
-    },
-    {
-     "date": "05:35",
-     "close": 3604.5
-    },
-    {
-     "date": "05:40",
-     "close": 3606.60009765625
-    },
-    {
-     "date": "05:45",
-     "close": 3606.5
-    },
-    {
-     "date": "05:50",
-     "close": 3605.199951171875
-    },
-    {
-     "date": "05:55",
-     "close": 3607.10009765625
-    },
-    {
-     "date": "06:00",
-     "close": 3607.800048828125
-    },
-    {
-     "date": "06:05",
-     "close": 3606.89990234375
-    },
-    {
-     "date": "06:10",
-     "close": 3607.39990234375
-    },
-    {
-     "date": "06:15",
-     "close": 3608.10009765625
-    },
-    {
-     "date": "06:20",
-     "close": 3608.199951171875
-    },
-    {
-     "date": "06:25",
-     "close": 3607.300048828125
-    },
-    {
-     "date": "06:30",
-     "close": 3606.199951171875
-    },
-    {
-     "date": "06:35",
-     "close": 3606.39990234375
-    },
-    {
-     "date": "06:40",
-     "close": 3606.0
-    },
-    {
-     "date": "06:45",
-     "close": 3606.39990234375
-    },
-    {
-     "date": "06:50",
-     "close": 3607.199951171875
-    },
-    {
-     "date": "06:55",
-     "close": 3607.0
-    },
-    {
-     "date": "08:00",
-     "close": 3606.800048828125
-    },
-    {
-     "date": "08:05",
-     "close": 3608.39990234375
-    },
-    {
-     "date": "08:10",
-     "close": 3608.5
-    },
-    {
-     "date": "08:15",
-     "close": 3610.199951171875
-    },
-    {
-     "date": "08:20",
-     "close": 3612.300048828125
-    },
-    {
-     "date": "08:25",
-     "close": 3615.199951171875
-    },
-    {
-     "date": "08:30",
-     "close": 3614.89990234375
-    },
-    {
-     "date": "08:35",
-     "close": 3616.60009765625
-    },
-    {
-     "date": "08:40",
-     "close": 3620.89990234375
-    },
-    {
-     "date": "08:45",
-     "close": 3617.0
-    },
-    {
-     "date": "08:50",
-     "close": 3616.89990234375
-    },
-    {
-     "date": "08:55",
-     "close": 3616.300048828125
-    },
-    {
-     "date": "09:00",
-     "close": 3619.39990234375
-    },
-    {
-     "date": "09:05",
-     "close": 3615.39990234375
-    },
-    {
-     "date": "09:10",
-     "close": 3614.0
-    },
-    {
-     "date": "09:15",
-     "close": 3618.0
-    },
-    {
-     "date": "09:20",
-     "close": 3615.699951171875
-    },
-    {
-     "date": "09:25",
-     "close": 3612.10009765625
-    },
-    {
-     "date": "09:30",
-     "close": 3612.699951171875
-    },
-    {
-     "date": "09:35",
-     "close": 3616.300048828125
-    },
-    {
-     "date": "09:40",
-     "close": 3616.199951171875
-    },
-    {
-     "date": "09:45",
-     "close": 3619.199951171875
-    },
-    {
-     "date": "09:50",
-     "close": 3616.39990234375
-    },
-    {
-     "date": "09:55",
-     "close": 3617.300048828125
-    },
-    {
-     "date": "10:00",
-     "close": 3626.10009765625
-    },
-    {
-     "date": "10:05",
-     "close": 3617.10009765625
-    },
-    {
-     "date": "10:10",
-     "close": 3622.699951171875
-    },
-    {
-     "date": "10:15",
-     "close": 3622.39990234375
-    },
-    {
-     "date": "10:20",
-     "close": 3622.10009765625
-    },
-    {
-     "date": "10:25",
-     "close": 3625.10009765625
-    },
-    {
-     "date": "10:30",
-     "close": 3625.0
-    },
-    {
-     "date": "10:35",
-     "close": 3623.5
-    },
-    {
-     "date": "10:40",
-     "close": 3621.89990234375
-    },
-    {
-     "date": "10:45",
-     "close": 3620.39990234375
-    },
-    {
-     "date": "10:50",
-     "close": 3614.39990234375
-    },
-    {
-     "date": "10:55",
-     "close": 3618.39990234375
-    },
-    {
-     "date": "11:00",
-     "close": 3614.39990234375
-    },
-    {
-     "date": "11:05",
-     "close": 3610.89990234375
-    },
-    {
-     "date": "11:10",
-     "close": 3609.60009765625
-    },
-    {
-     "date": "11:15",
-     "close": 3611.39990234375
-    },
-    {
-     "date": "11:20",
-     "close": 3614.0
-    },
-    {
-     "date": "11:25",
-     "close": 3618.60009765625
-    },
-    {
-     "date": "11:30",
-     "close": 3619.60009765625
-    },
-    {
-     "date": "11:35",
-     "close": 3617.5
-    },
-    {
-     "date": "11:40",
-     "close": 3622.0
-    },
-    {
-     "date": "11:45",
-     "close": 3623.0
-    },
-    {
-     "date": "11:50",
-     "close": 3621.800048828125
-    },
-    {
-     "date": "11:55",
-     "close": 3625.10009765625
-    },
-    {
-     "date": "12:00",
-     "close": 3623.800048828125
-    },
-    {
-     "date": "12:05",
+     "date": "14:30",
      "close": 3620.10009765625
     },
     {
-     "date": "12:10",
-     "close": 3620.89990234375
+     "date": "14:35",
+     "close": 3619.39990234375
     },
     {
-     "date": "12:15",
-     "close": 3621.199951171875
+     "date": "14:40",
+     "close": 3620.199951171875
     },
     {
-     "date": "12:20",
-     "close": 3621.39990234375
+     "date": "14:45",
+     "close": 3625.39990234375
     },
     {
-     "date": "12:21",
-     "close": 3619.89990234375
+     "date": "14:50",
+     "close": 3622.89990234375
+    },
+    {
+     "date": "14:55",
+     "close": 3629.199951171875
+    },
+    {
+     "date": "15:00",
+     "close": 3627.10009765625
+    },
+    {
+     "date": "15:05",
+     "close": 3626.300048828125
+    },
+    {
+     "date": "15:10",
+     "close": 3628.5
+    },
+    {
+     "date": "15:15",
+     "close": 3630.10009765625
+    },
+    {
+     "date": "15:20",
+     "close": 3628.300048828125
+    },
+    {
+     "date": "15:25",
+     "close": 3628.10009765625
+    },
+    {
+     "date": "15:30",
+     "close": 3630.10009765625
+    },
+    {
+     "date": "15:35",
+     "close": 3630.39990234375
+    },
+    {
+     "date": "15:40",
+     "close": 3631.89990234375
+    },
+    {
+     "date": "15:45",
+     "close": 3629.800048828125
+    },
+    {
+     "date": "15:50",
+     "close": 3629.5
+    },
+    {
+     "date": "15:55",
+     "close": 3627.89990234375
+    },
+    {
+     "date": "16:00",
+     "close": 3630.10009765625
+    },
+    {
+     "date": "16:05",
+     "close": 3632.0
+    },
+    {
+     "date": "16:10",
+     "close": 3632.699951171875
+    },
+    {
+     "date": "16:15",
+     "close": 3631.199951171875
+    },
+    {
+     "date": "16:20",
+     "close": 3632.39990234375
+    },
+    {
+     "date": "16:25",
+     "close": 3632.5
+    },
+    {
+     "date": "16:30",
+     "close": 3630.699951171875
+    },
+    {
+     "date": "16:35",
+     "close": 3627.60009765625
+    },
+    {
+     "date": "16:40",
+     "close": 3629.699951171875
+    },
+    {
+     "date": "16:45",
+     "close": 3628.60009765625
+    },
+    {
+     "date": "16:50",
+     "close": 3628.199951171875
+    },
+    {
+     "date": "16:53",
+     "close": 3627.60009765625
     }
    ],
    "news": [
-    {
-     "title": "金価格は3,600ドル付近で膠着、専門家「FRBの追加利上げ余地は限定的、2027年の強気相場に向けエネルギー蓄積中」",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yUEJlUzJvYllPNVBsbGpPMHYtQk1icE5kOS1feDYyd0gxc2hlbFdqVng3bWItbjFwVFoxT2w4NTB2XzBnTGEwVDZTTnVraW4xUjAyaGt2S3U5T1FQWWczbGRaUXkzSmJsSzRKRE96UzlRdUFw?oc=5",
-     "source": "BigGo ファイナンス",
-     "published": "2026-12-29T12:25:00+09:00"
-    },
     {
      "title": "金価格は小幅高、米金利見通し見極めへＦＯＭＣ議事要旨待ち",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdHBKSzh3T25uM1EyWDZMZjI2NXg1dnBIdEpLcU9kbUNoaXBPMTZxNXlDWHU5MW1BZ2RlRzdIdUVKbTlEMnN3LW5NaUZQUzlsdUdfeEV3aklnT3BuV2w1X1plQURkcEJObzktWlBTb1lEcHZfMW1PZnFpMHEwMjRPQWkyOFdiUzBoNWpLVlp3?oc=5",
@@ -19175,6 +19702,12 @@
     {
      "title": "金価格は小幅高、米金利見通し見極めへＦＯＭＣ議事要旨待ち（ロイター）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBROW44cUFWT2MtZ3UzMExFMEVuNkFQbjN3bWEzc1hmM28tT3VtbWM3ZGlLbGF5bEwtdWhOSjdKeEZESk0wZ0hiNWZjbC03YWFoV2FzU3pkeG5McTFRN2g0QnFnZjdtTGRKS2R6akNGQTRHTDIyMUpOUUtLaExLOEk?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-29T10:07:14+09:00"
+    },
+    {
+     "title": "金価格は小幅高、米金利見通し見極めへＦＯＭＣ議事要旨待ち (ロイター)",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcHZMZVlXYm04UTBmdE05OU94WnRhV3MzMWR0Z2sxSnR4ZjQ3UThyZU1Hb2x1cHc3YXFja0x1QUhReEM2TkxPUG9BWm9MdkNmZ3BkOXpWdXpXV1lmTi1TYlZEd2JJbzFzYjkxLXhmcDdvb2VXR2JjcVY1RGxNbGZXek9sZWlIRXB1dTFlS3FB?oc=5",
      "source": "Yahoo!ニュース",
      "published": "2026-12-29T10:07:14+09:00"
     }
@@ -19191,9 +19724,9 @@
        "published": "2026-12-10T17:00:00+09:00"
       },
       {
-       "title": "金価格反発でも「最高値回復」に疑問符…大信証券「流動性に限界」",
-       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lMkt1NFA3TEFCUDFCTVhoNHFmVllTZVIyWTMxeHVtRnZNUXdvamhVX0NlclgzN2VvTHZOLVFmWVVMQ2JBT1RQNkxwQkJ1akx5NHc5eGZldTlwVjZYdE94REdDN3UxVWluaUZ3QU5UVnhIeWJO?oc=5",
-       "source": "BigGo ファイナンス",
+       "title": "米FRBが利上げでも「金価格が反発」する理由、12月利上げはすでに織り込み済み",
+       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Zdld2aWV4RmN2dm1faUlXRVc3dlBvS0hvZmROWVFfd09tYmN4SUhVdFVtRU4taFBwNEwxRmgwbmRfOS1Cc3YxNGw1MVBDMDlmU1ZadHlRNFhOZ0E0VTJJdFpQc1FYaldNc3B0aTNpNU50SHJpU1dOZmE4TWFlVEE?oc=5",
+       "source": "Yahoo!ニュース",
        "published": "2026-12-10T17:00:00+09:00"
       }
      ]
@@ -19221,15 +19754,15 @@
      "change": 2.63,
      "news": [
       {
-       "title": "金（ゴールド）週間見通し｜豪中銀の金準備約45％売却が判明、「有事の金買い」は不発でも需給に改善の兆し 2026年12月17日",
-       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ScjVyWkdUWGhKZW9LaEJ6S00yTE9NUDdNQmZMRVZSdmY0MkhiOXFKSFdIa2FZQmJVZHc0d19Yc1h5bXBua0hieWZFUHc5RW5YWk9rdnNaSEh0OUFjQm1SeGkxRQ?oc=5",
-       "source": "外為どっとコム",
-       "published": "2026-12-17T17:00:00+09:00"
-      },
-      {
        "title": "ＡＩの影響を受ける金価格",
        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10X3ZXNThPek9xMEFWWEFibnE2Y1lWN2tLbWhiZDZCcUdwc1JYQVJfNEtDRE9tcFFpTURLSmFfdVlIOWJHMEVqeWgwSHRGYVEzVzVack90WllEbFJwYnc4?oc=5",
        "source": "三菱マテリアル",
+       "published": "2026-12-17T17:00:00+09:00"
+      },
+      {
+       "title": "金（ゴールド）週間見通し｜豪中銀の金準備約45％売却が判明、「有事の金買い」は不発でも需給に改善の兆し 2026年12月17日",
+       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ScjVyWkdUWGhKZW9LaEJ6S00yTE9NUDdNQmZMRVZSdmY0MkhiOXFKSFdIa2FZQmJVZHc0d19Yc1h5bXBua0hieWZFUHc5RW5YWk9rdnNaSEh0OUFjQm1SeGkxRQ?oc=5",
+       "source": "外為どっとコム",
        "published": "2026-12-17T17:00:00+09:00"
       }
      ]
@@ -19260,7 +19793,7 @@
     },
     {
      "day": "2026-12-24",
-     "count": 5
+     "count": 4
     },
     {
      "day": "2026-12-25",
@@ -19280,29 +19813,29 @@
     },
     {
      "day": "2026-12-29",
-     "count": 6
+     "count": 7
     }
    ]
   }
  ],
  "videos": [
   {
-   "id": "TEKeRjSTPks",
-   "title": "キューバ攻撃「有事のドル買い」で円安　影響“限定的”も動向注視(2026年12月29日)",
-   "channel": "ANNnewsCH",
-   "published": "2026-12-29T12:19+09:00"
+   "id": "Le4byu9QVho",
+   "title": "【記者リポート】関文科相辞任で打撃の中…高市政権、来年の戦略と課題は　経済政策は“賃上げ”に重点",
+   "channel": "日テレNEWS",
+   "published": "2026-12-29T15:03:41+09:00"
   },
   {
-   "id": "1F_mO0LN4fg",
-   "title": "米軍による軍事攻撃　キューバ大統領「自衛権放棄しない」　日本経済への影響は【グッド！モーニング】(2026年12月29日)",
-   "channel": "ANNnewsCH",
-   "published": "2026-12-29T12:02+09:00"
-  },
-  {
-   "id": "77hVzcoiIC0",
-   "title": "【平成6年生まれ組】中央大学附属高等学校の卒業生の今に迫る！【配信版/同級生プレイバック】",
+   "id": "zM9BCztiPpc",
+   "title": "物価タイムトラベル　拡大版【ラーメン6銭から1000円の壁まで…1杯の価格でめぐる日本の経済史】",
    "channel": "テレ東BIZ ダイジェスト",
-   "published": "2026-12-29T12:00:16+09:00"
+   "published": "2026-12-29T14:40:22+09:00"
+  },
+  {
+   "id": "UUgoKm-OJk8",
+   "title": "トランプ氏「我々の国土に対する直接的な脅威」＆専門家「攻撃はキューバ政府に有利に働く」",
+   "channel": "テレ東BIZ ダイジェスト",
+   "published": "2026-12-29T14:35:46+09:00"
   }
  ],
  "lives": [
@@ -19339,9 +19872,9 @@
   {
    "name": "日経平均",
    "unit": "円",
-   "price": 60563.83,
-   "change": 616.5604687500017,
-   "changePercent": 1.0285046734757353
+   "price": 60755.81,
+   "change": 808.5404687499977,
+   "changePercent": 1.3487527873617537
   },
   {
    "name": "NYダウ",
@@ -19367,16 +19900,16 @@
   {
    "name": "原油 WTI",
    "unit": "ドル",
-   "price": 80.81,
-   "change": 0.9200006103515648,
-   "changePercent": 1.1515842000003467
+   "price": 80.42,
+   "change": 0.5300006103515642,
+   "changePercent": 0.6634129608220247
   },
   {
    "name": "金",
    "unit": "ドル",
-   "price": 3620.2,
-   "change": 17.099902343749818,
-   "changePercent": 0.47458860093487243
+   "price": 3627.9,
+   "change": 24.79990234375009,
+   "changePercent": 0.6882934603976717
   },
   {
    "name": "米10年金利",
@@ -19388,9 +19921,9 @@
   {
    "name": "ビットコイン",
    "unit": "ドル",
-   "price": 48951.84,
-   "change": -285.1482812500035,
-   "changePercent": -0.5791342874612645
+   "price": 48419.81,
+   "change": -545.2212500000023,
+   "changePercent": -1.1134910692005375
   }
  ],
  "fear": {
@@ -19504,217 +20037,217 @@
   {
    "key": "us",
    "label": "アメリカ",
-   "count": 7,
+   "count": 0,
    "news": [
     {
-     "title": "トランプが台湾を「中国の一部」と表現 米国内外から「外交上の過失」と批判",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05dWo5Uk85TGRhV1Ywb1NCYjc2c240Y0ZCQkZUZ3o5SjRJbVl2Xy1ybHo2VnlJSGFaZ0ZsTWtRMlpOUnFFOFVCZkdJTXNWTlpaRlY4aHc0WFpzS0ZYYXlfTjJMajZrMndqZXRzNzh3QUQ0ZGJ4ZWU1cjlkekpRVFE?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-29T10:00:00+09:00"
+     "title": "トランプ氏「直接的な脅威」と正当化も国内外から批判 国連「国際法違反」 専門家もドローンの本土到達に疑問視 キューバ攻撃",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXVkVuY0Q3VnBfTGpxX1p1d3p1MEx6VktLWHBxZFcyWGhtQXUxLXRtY2dQZTZ5RU85LS1NNHlJY2kwMXVlaGZZZGtEcmlBLWIyTndoUF93blYxTnRMYVVISWh3MFFxb1lsZk9FNDVWV0otQXFo?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-29T16:48:42+09:00"
     },
     {
-     "title": "ノーベル平和賞マチャド氏、米国のキューバ攻撃を支持 共産主義政権は「西半球の脅威」（ＡＦＰ＝時事）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xblFNRU00SmFSaHVrLTB2c3V6ZU1yWmlQMUczNDkybEtiN0R5Y21XcDR4QTlLckVGRmJoRUZfalFMa1pJY0UxWDdRMldPREVERmt5WEhrS0VkakxXNWZSSlE2M2hiSXZIelhrVUUyVS1LUVhVQk5kVmZBWEdldms?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-29T08:28:40+09:00"
+     "title": "トランプ政権のキューバ攻撃…世界各地で広がる抗議活動 米に亡命のキューバ系住民は感謝も（2026年12月28日掲載）",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaUlHMDI0Z0EzcUt6Q3pZN1I4SjBzMV82NGpWM0FzMDcxMEs2OUlrSzlHd0hiZUNzd3puWDZmeUU5UVA4ZDZwaXRNcWUxdGx2eXk3ZlRra3VHRTk0bEo0OFRWcmJ4T1pEREdlbW91VWNpTHRkdmVua0F4NTVvTFZrUnlGVTI?oc=5",
+     "source": "日テレNEWS NNN",
+     "published": "2026-12-29T16:21:03+09:00"
     },
     {
-     "title": "【トランプ米大統領】 ルビオ国務長官がキューバと接触｜FX・為替ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jbzB3c3RuaHFuTjZrbkp3SWhUUENURG40VVZ2ckxRYlNHY0hscF9KVm1lbFBwUUFzcEFTc2ZBUlFxa2Yxc0NNWlRibDhIY1ZvZEE?oc=5",
-     "source": "ザイFX！",
-     "published": "2026-12-28T22:27:00+09:00"
+     "title": "カストロ氏らのキューバ革命で関係一変…アメリカとキューバ、対立の歴史",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vY0VIaExFbS0wNTA1T3FEdmVhU2tVd09aWDFFM3BOM3M4ODdfT1VUS2dIbUptTHVsQTRWRkw0dWo5aWQ5QTVjSkFfbEs3dHIyZU1UcTFIRWpHWUFVRmJWa1dob0hrU2JBN0hiNGRn?oc=5",
+     "source": "au Webポータル",
+     "published": "2026-12-29T16:00:00+09:00"
     },
     {
-     "title": "イラン、米国から直接協議提案のメッセージ受領 「宣伝」と批判",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YN3FicWlEZHJxdFZfMGVndjFIcTdwUUg1LWtrTzBKY3p6cmJGNkNvWS1mMTVCSWNuSHRNODl2b21EXzlTS09hbzVudXVXWkJrd0VZRk92T3FNVlM2SVdDQVR6WnItSDFDODlTaA?oc=5",
-     "source": "日本経済新聞",
-     "published": "2026-12-28T21:48:44+09:00"
+     "title": "アメリカがキューバを攻撃",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlck4tLUpXd3ZBRHRsWTNjZzZ6WDNjYktZaE5xeXAwTV9FNEVNNHMwanZFSkJYMzJFQURaa08yTExaOXUtbGc0WXgyaktyczExWkNVeXZ3dXVvOVg3RTdR?oc=5",
+     "source": "選挙ドットコム",
+     "published": "2026-12-29T15:40:57+09:00"
     }
    ]
   },
   {
    "key": "latam",
    "label": "中南米",
-   "count": 1,
+   "count": 0,
    "news": [
     {
-     "title": "「トランプのかいらい」は誰か？ ベネズエラ民主化交渉の内幕",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxRkZOT3VRdmI5bDBHM2MtY3RmbXNWdlctMmRMSGtPcnRQSUNxR0Fyay1sZ0VKazZuVmdWNXFOdl9VUWNCN2Q5cGxsTXVQQzVlamNhbW9QVi1sdm81SF9DYnU0MFZ4YlZr?oc=5",
-     "source": "毎日新聞",
-     "published": "2026-12-27T17:00:00+09:00"
+     "title": "【K-1】ブラジル強豪コリセウが圧勝！止まらぬ蹴りとヒザでロシアの“MAX王者食い”を撃破",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00LTBReE8tTV9kQmZxak5tNk9uMS02ZTRfX2xYSV9MaG14VmZydDhpT0d1ZWhGSFBkQnFjbXczYXEwMTdfYm1IQXI1a0gydlFmMklNdWVB?oc=5",
+     "source": "efight.jp",
+     "published": "2026-12-29T15:37:45+09:00"
     },
     {
-     "title": "【中継】トランプ大統領「直接的な脅威だった」キューバ攻撃を正当化 キューバ大統領は「米と対話確立を」",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2SjZHWDhUUmJDMlVISVU3VnpnUEhxTjBGa1FXT2JfRUp3ZUJZTHJwWkZCaXYycDZQTVBTdk93aUVpb1dKR2oxX3hlNVc2T0g1Uko5Y2xVQTZJN1diVkFWRWFaeGdiT3R3b3ItU2JB?oc=5",
-     "source": "au Webポータル",
-     "published": "2026-12-29T12:02:34+09:00"
+     "title": "米国のキューバ攻撃、カナダ・ブラジル・メキシコの新連携に試練－3カ国首脳が共同声明",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02QTM2LU41R1ljTmMySHBwNHphalRDbVRGY0lsX0hhQ0tscXNybURpRElSRHJDMnpoN3NSZnI1cThrUmhLWDRXUG8tb2ljOU5kZ0pwQXJRQ0pYMDAzZFJxM2VqNENMc3ZqNTVDRjZfMk9RMzlVZTFJ?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-29T15:00:00+09:00"
     },
     {
-     "title": "運転手役勧誘疑い、男逮捕 愛知・小牧の強盗事件",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81WlZJYVFTN2V0VHJPanYwOWtnWEszU1Q4UGQ1NW81SWc1dG5LRG9UVUJYMFNMQTJTOElGMUFzNWNONEhKWDhsVWV3cTU3Zw?oc=5",
-     "source": "NEWSjp",
-     "published": "2026-12-29T11:46:53+09:00"
-    },
-    {
-     "title": "米のキューバ攻撃反対＝中国外相",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcTNMb19lT2JVNFg4VUJPOXFnRnM1NFRWQ0VWLWpIUi1HYUZiSWE1MnFiempGZFowZWNSWXpuUGNWdGFYSE1vbXJDd2JMaWVuQkdpRlJfZjMwblBKbGtyNjZpbVhiMXQyUzFfcGpQRWZrN1ZMeFItdDZzRDFXQ3JUbGVYRGpVVkNNRlVZZEp1RGItSk80NV95QjQ0dU1oR1p5VjFvVlpoQ0YyU0VHclVRalJNYkFsQ1cwWVREV1ZUZmMxWjBLSFZrLS0xSkRpUdIBfkFVX3lxTE9HakpkXzM2TkExZ1ZBbjBhckJpbDBEWWROUFNQY3VuRkF2SFVkbW90TkFDOWhIWTFkUVgxbXVnbGtsdm1UamN5VkhjVHNUdzZ3NmtFcVJJbWt0c24xSnFCVlBxM1BfbUM1dUZEc3ZRbjlFWEZmeDJfYTVNNEVpdw?oc=5",
+     "title": "米国のキューバ空爆に憤る国際社会、中ロは安保理招集…トランプ氏は「自分のことでも心配していろ」（2）",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUFFIZklfRnFSNFZFamNHbDJURklCLVpvNUpHak9sNGVpclhoLXktbWVFQUxxWVVoTGQzbmxRZTd5ZVBhTUgyT0ppRU1aakFzTUpxZzN5a3Z2N3U3VGlKWUs4LVZKZkZGcWZLWGlIZXN1N2JqR3BodEFZTC1DeWZrbTAycDd6YmFFaFpXctIBjAFBVV95cUxOUFFIZklfRnFSNFZFamNHbDJURklCLVpvNUpHak9sNGVpclhoLXktbWVFQUxxWVVoTGQzbmxRZTd5ZVBhTUgyT0ppRU1aakFzTUpxZzN5a3Z2N3U3VGlKWUs4LVZKZkZGcWZLWGlIZXN1N2JqR3BodEFZTC1DeWZrbTAycDd6YmFFaFpXcg?oc=5",
      "source": "ｄメニューニュース",
-     "published": "2026-12-29T11:42:00+09:00"
+     "published": "2026-12-29T14:56:00+09:00"
+    },
+    {
+     "title": "米キューバ攻撃 国際社会から批判相次ぐ",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pTVVxS3NnS3NUSEJXU0dKTUxJWXFxUFJmd3BfRHdYbUlBNWdsVjQ3MnZHTm5uSE9tQ1lnV3BEcGZBTVo0VnNSb0tkSS0yQVBCbXdVbTVQWWRZUGxxakRTVTVKaE40YmxMNDFmX3dFQjA0MndqSldRRnQtcw?oc=5",
+     "source": "ニコニコニュース",
+     "published": "2026-12-29T14:06:22+09:00"
     }
    ]
   },
   {
    "key": "europe",
    "label": "ヨーロッパ",
-   "count": 9,
+   "count": 0,
    "news": [
     {
-     "title": "｢今はすべて中国人のものになりました｣…中国移民を歓迎したイタリアの街に取り残された80歳女性の嘆き",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUUWdBZE1LWDhQbTFJU1VjNy1hQUYyS1FXbkIxS3dzb3Y4WjFoemNkUmJtWEpNd2ZtbXkxaDkwejNKMmdBMzREU0pRUTNqQVdWUzRWVw?oc=5",
-     "source": "PRESIDENT Online（プレジデントオンライン）",
-     "published": "2026-12-29T09:20:09+09:00"
+     "title": "英ボーダフォン、英国顧客2万5000人未満の情報に不正アクセス 通信サービスへの影響なし",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KVEtEclk1OGVwd1pLOGZ1b0lJYkotaG10S29IVWJuNjlKeHJ1YVRZNkYxeXoyeFV5ZFVVUWNqMnJnWXIzRFVIM00zTDA0VVZZeWpZSGlHdUhEbTFicUtpVDZpSGwya2x1UlE?oc=5",
+     "source": "NOVAIST",
+     "published": "2026-12-29T15:45:47+09:00"
     },
     {
-     "title": "ロシア大統領がスロバキア首相と会談 欧州の結束にくさびか | NHKニュース | 資源・エネルギー、ロシア、プーチン大統領",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WYjk1R2RLcmtLYzN3S1RzZGhPSkZvbDNnZWhTUHBfNmlqeWR3M1M3MGVFVWdOU0ZaNkwwdzlULXpYUVU1aWtsYWdzbUNXZ1hNZURteWVNVjVkME1hV2Jv?oc=5",
-     "source": "NHKニュース",
-     "published": "2026-12-29T05:28:00+09:00"
+     "title": "「この気品で3万円台から!?」フランス老舗LIPの角型時計「チャーチル」新作5選！ビジネスも休日も気負わず着けられる1",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yVEhQWG1VdVBucVoyWlhucTRyQ1hPVjUzVHlhWGkzSk16NXFrczU0X3Q3YzBHclVqMllsRGw3N0xuWkFoSHR0REF5NGZUb0NGT2lXMW85TnVqUF9nQ19wdW4wSlNncjI5NnF0ZVd0NHNlbUxIUFRrYU9qbw?oc=5",
+     "source": "ニコニコニュース",
+     "published": "2026-12-29T15:03:21+09:00"
     },
     {
-     "title": "ドイツ西部で4階建て集合住宅が崩壊 1人死亡 11人が行方不明の情報 直前に爆発音も原因不明",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TR1dsVUNMWHQ3Z1VKQ090dGg5eFFGdDY3RlJSb0JlU0NQNEZ3NUFGQnlpYzlDWXpJaFo1X3IxS19XWE94SHpYcjU0XzZvamdMZkhCMk1WZVNLZ3ltWUxkU3hXLXJJRll2c3IwT0ltQjk3SXlNSDBoWEVKOXVFRTQ?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-29T02:06:29+09:00"
+     "title": "EUの実質賃金、2027年は0.6%増の見通し - ニュースと統計",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUml0b3RRUHhmLTk1UUVFa0FsN2VCWF9vdnloMTRZTkozVzlNemhmOW4zV3hZS0hTYjF3TGtjbXBweF9hX2hiVnFqeVR3ODBtbUtmLWpyU0pPYmVEVzN4LW4yTjQzSlEtY2VRUzEzUEN4dFFKTy1WaC1Tc3J6YkdhRDNkNnYzRjRWME16NkNhUF91X042RURnc3A1NFVlcHp2MzhENjFtVXpZVTMzVHA1MTlVSUdJUzFQdzFmcUR4Tlk?oc=5",
+     "source": "IndexBox",
+     "published": "2026-12-29T15:02:35+09:00"
     },
     {
-     "title": "セルビア大統領選で与党候補が勝利 東欧で米・ロ・EUの綱引き激化",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93UkktZVFUREdBMFI2RE1OQ0Q3S2Zxc0VjRi0tS2NrbnRULXhrT3FHRUU3WkFnQ2h3WEY2bTMxZVlJZkhqSkdJbmJWOE1zSlBTMExMS0o5T09Bd1hXaEkzM0ZmWHVVdTNkMExfTA?oc=5",
-     "source": "日本経済新聞",
-     "published": "2026-12-28T10:56:15+09:00"
+     "title": "ボグダン・ロデアヌ下院国防委員会副委員長は、ブカレスト駐在ロシア連邦大使ウラジーミル・リパエフの最近の発言に激しく反応／「失せろ、大使殿！」",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjFfbWhPR0RGQnFMREhFTVlkY2gxOW1oVHZDdUh4bk5Pd3BTdnJyaXlMM0hSbzRvT0NXWVBZNWJXMnFvR2FPUW1ZX0lVOEtsbWdrQ1RfVHdqWEJZSW5BT1JkbFdLUWt2aHFsbUhYM1FaV0lkcUhJV1g5NWtkc0RMTm51QTBYT2o2YXF4UXpLbVZ2M1VjdXFDS25YRGlSX3JzN2ZreU02WFI?oc=5",
+     "source": "Informat.ro",
+     "published": "2026-12-29T14:57:18+09:00"
     }
    ]
   },
   {
    "key": "russia",
    "label": "ロシア・ウクライナ",
-   "count": 11,
+   "count": 0,
    "news": [
     {
-     "title": "ロシア大統領がスロバキア首相と会談 欧州の結束にくさびか | NHKニュース | 資源・エネルギー、ロシア、プーチン大統領",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WYjk1R2RLcmtLYzN3S1RzZGhPSkZvbDNnZWhTUHBfNmlqeWR3M1M3MGVFVWdOU0ZaNkwwdzlULXpYUVU1aWtsYWdzbUNXZ1hNZURteWVNVjVkME1hV2Jv?oc=5",
-     "source": "NHKニュース",
-     "published": "2026-12-29T05:28:00+09:00"
+     "title": "プーチン氏、フィンランド領空へのロシア製巡航ミサイル侵入認める 技術的不具合が原因と説明",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54Tkt1aFJPQzBnUndNZ1o4OFRmU09YWlRtbjBxazV2WDVtcl9WVjBWMUswWDRyWlJ0cVV3aHhuZThuaDVTbUZ3VWtlUm9TblJtTUZ3OXZSbk5kTndmZ1RELVRla3VjWi1kc2dZ?oc=5",
+     "source": "NOVAIST",
+     "published": "2026-12-29T15:37:56+09:00"
     },
     {
-     "title": "ゼレンスキー氏「国産ミサイルでロシア攻撃成功」（ABEMA TIMES）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13QjV0cGw3Zy1Yc2NqRHhONWN1Y1BCWnZISS1DamxRQ1pzbnhMYWpqV0FFTXhzM2VuRU9rOFNRWno0OVJfeWd3ZkhMN0dzUVVVQnhTdTRYTkkzVnVYNEs2clBnZENsbFRDQ296RWo1bVg3WXQ1R1g4X3VrR0RvVjg?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-28T18:06:17+09:00"
+     "title": "ゼレンスキー氏、ロシアの重要インフラ攻撃準備を警告 新年の一時停戦めぐり米欧に対応要請",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UZFRHeEVLT2pMZ0tqa1dVdEZVekd3RHFiZGdCQ0hvdHd2TmR3WnRRYnhaN3FRano3TnRzZXhZNnMyS2JETmUyLV9FUlNNWDlnYkN4emdEbzBXMnlSTTNVVzNlVQ?oc=5",
+     "source": "NOVAIST",
+     "published": "2026-12-29T15:28:50+09:00"
     },
     {
-     "title": "冬ごもり特選集：霧から現れたロシア戦車 「投降すれば拷問」日本人兵の明かす戦地",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpb011R0E5MGlSMWhVNjFyYXYxcEZCRVNWcGZ2aEVvbm53RTNPblNKOWZ2Q1puWnlhcmtuVlBzQ2dIRGtmUG5nNTZrR0xTQ0VqRDl2U2VKVnNUS0cxbmFrcGRLSTd3bW15?oc=5",
-     "source": "毎日新聞",
-     "published": "2026-12-28T18:00:00+09:00"
+     "title": "ロシア、米国のキューバ攻撃を非難 ウシャコフ補佐官が米ロ関係への影響を示唆",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zQXRkVlVFY244cndDX2VSbVZOLVpBNkRZaGF6NkREUEJRV1VyNTZUZlBNME5xMm1IXzN6U19NZ1RuMWxPNUtiVC0yZmtOR0drZllFZnh5d3FLb09PREF4MDVfUF9fNVE?oc=5",
+     "source": "NOVAIST",
+     "published": "2026-12-29T15:23:10+09:00"
     },
     {
-     "title": "ウクライナの戦果を「国家機密」に...プーチンがロシア国民にどうしても知られたくない「戦争の現実」",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pdW4zc1d2VGxkUlJRVFM5VjNKNXpWdVdLRjFibnptX1dQNWYyWVZKSGdMTVFhSm5yeGQ3TXJKdHhUc013bFFHbHBVYUJJckUxZzI4b01WSGsxMzlLX0R1STNsbVphdWM?oc=5",
-     "source": "ニューズウィーク日本版",
-     "published": "2026-12-28T15:50:00+09:00"
+     "title": "ブカレスト駐在ロシア大使：「ルーマニアの大統領選挙は、候補者の誰一人として権力を握るエリート層に都合がよくなかったため、無効にされた。この状況にロシアの痕跡を探すのは無意味な試みだ」",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcFU1ajFUVnR6YVljWEhGY2NhdmFzX0puQzF1X2V5VEFUa0J4a3E5V3JjMGxmUUJRaUxlUTBnMHJseUdfdGEtcFl1M0kxWEpNMVFEX3U4TFZDNXBIbWZmTE41TjNESEtocHZIT3k2R0Zwc2ZIM3FUNDNDVWtpY19jUXc0clF0QVhEeE52X2ZhZ2xxQ1lzajBZZmhxZTlyWUc2NTBsM2FONkI2R1JiMVE?oc=5",
+     "source": "Informat.ro",
+     "published": "2026-12-29T15:14:46+09:00"
     }
    ]
   },
   {
    "key": "mideast",
    "label": "中東",
-   "count": 10,
+   "count": 0,
    "news": [
     {
-     "title": "米、イランの山へ攻撃検討表明 地下深くに核施設疑惑（共同通信）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TRHltZ2VEcVVhelBDVmdQQkpDZWlwVVN4TkNKa1NfRExia0htaDZfY3QzZ0Z2RzBFWVdaeGZQMnAxdjdvWHQ2aEJyZURIb3Z6NThxd0ZMWVpaN05RR3pUb2xjc09GR2ZRUmpZV2JmbW9NTEpVanl0VVN0V2x5RW8?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-29T05:26:32+09:00"
+     "title": "サウジ外相とアラブ連盟事務総長、スーダンへのいかなる外国の介入も拒絶",
+     "link": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQcUZSMUZMUl9rV1lLYkhOOFZPQ2NIOHhPekJFZlh1azA1OXJaV2dYZ2NiclE1RXcweEsyV29wa1hvVjBKa3ZYYkd3NUFWdVdLZTZwS0lwUmZ0RkVLN1ZJdU9sRHdhdDJ6al9idVZaMk1iTHZlN01fOFR4N3BRRk5jUjZHek93SVhsQnI4eTR1bVpQYTByOFlvaUVYd2k3ZkJlbWRNR1NhOFZwZ0Utd1VXYktQWHhSaDRVUVFSRlV1Y0M1U2ZwMlpiVmlnQ2pYNjAxUkV6aE9rLURiLWh3UnVaZzNpSl9DMVJPTTVfSXpzWDRLMlVwb0VGd1ZTanZJejFFeTYyRDZiUjRxM1pJbF9UQ1RnRnpHZElRcXNpVWZ3aVhSYXAtSGdMbUVVaEtlZmNaRU5CM041QllmakViYVhsYW4wdW5pbUtieXlhLXdMbTlCRG5ybW9yaXg1YkFTV2lTU2JYOXJWYkZfZEtOOHRfWHRyNENNbFhmYW1wbTRJQlpSc3pUYUZfQzNrcDVCWG9kT1YtOHo4RUlLelg3Ym1yNGktV0UxemRjYzJ6NkVsQlYwa3d3WjFpSWJ6aEdOZDIxMkFoVk91QmppQjhZdFkycUV2bHVDdC1haC1EVWZyQzBtMExu?oc=5",
+     "source": "アラブニュース",
+     "published": "2026-12-29T16:31:10+09:00"
     },
     {
-     "title": "イラン、米国から直接協議提案のメッセージ受領 「宣伝」と批判",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YN3FicWlEZHJxdFZfMGVndjFIcTdwUUg1LWtrTzBKY3p6cmJGNkNvWS1mMTVCSWNuSHRNODl2b21EXzlTS09hbzVudXVXWkJrd0VZRk92T3FNVlM2SVdDQVR6WnItSDFDODlTaA?oc=5",
-     "source": "日本経済新聞",
-     "published": "2026-12-28T21:48:44+09:00"
+     "title": "ガザ地区保健省、紛争による死者7万5000人と発表 停戦後も続く人的被害",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JN0Zsd3hSYmVOV0ZxNEROTVBDMVpVV0k0Zk5vVGFQQmpLcllrVTNEOGp1TDZLd0ItTXNTRzJfV1QxMFowM01KUkNxSGhlaUlfZTlndjRFSU9yZ3Bvdk5GMHB0U2V2TmsyN2hYbUtjcw?oc=5",
+     "source": "NOVAIST",
+     "published": "2026-12-29T16:00:34+09:00"
     },
     {
-     "title": "「イランを過小評価した米軍…6週間足らずで予想の2倍の弾薬を消費、補充に最大10年」（中央日報日本語版）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UR213bUg0djFuS2gzNW1kZnczemJaNDNtWW1YcGI3N053YktKQkFjOVdtREIzSzNQU0NVeXphY2xMcTJXeF9zYjNXVDZxS1RLM2loSllsS280TmJtR29jTHF1Qy12cHR1M0s0UlJxaENTUm11ajlyclVabFZFdXM?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-28T14:11:55+09:00"
-    },
-    {
-     "title": "イラン「IAEAの査察は保留」核施設の安全など保証されるまで　イラン原子力庁長官",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUjdXZHVNeHVBX2xRYlRXMTViajRIbTFxQnNLbzc1ZWhpbERoZTBZODV0MlE2WXpSY1NyRG50V1I5a0I4dEpNWmJfa3RqWUNIUS15V0ZpN3E1Q2puLXNOcWJ0a3ExTk5iNlYzWklRYkxCbDlnMG9GT1FBWXJ1WkpTaHVSWkl0QdIBiwFBVV95cUxNU3VqTVcwdlc2X05VN05pRmdvc2ZERGl0Q1pIS2NNeTVKWW1yOVlxbnRLX2ZpR25OUGdnRkhmN2x3UzZ5aTIwRmo1ODA1WFNBd0J3VXkyT1ZqaDNaUWJkZjU2SHJwWFRNSGdzOVI0NHBqN0xhUWNQbWFKMWpCdjhLS2RKOV9vUHpHSXlz?oc=5",
+     "title": "米軍　キューバ攻撃後もイラン攻撃　「ホルムズ海峡で革命防衛隊の海上ドローン破壊」",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeVFjLVRoQmJ4b1RBWU1qQm9xXzh0bmlZalAwZ2s5NlhoNHRrSlpFV3dLV2FsbmxzMWp2YzREa01LQ2pXSGlDSkxUMzNwS3JUNVYzZDRFTjZYVi11WWRidjctcDVPMDVsTGlBUTFkOXZJdm94NHBYMUM0ZTB5bzNqcWhtY0hwbE9abnpz0gGLAUFVX3lxTE55UWMtVGhCYnhvVEFZTWpCb3FfOHRuaVlqUDBnazk2WGg0dGtKWkVXd0tXYWxubHMxanZjNERrTUtDaldIaUNKTFQzM3BLclQ1VjNkNEVONlhWLXVZZGJ2Ny1wNU8wNWxMaUFRMWQ5dkl2b3g0cFgxQzRlMHlvM2pxaG1jSHBsT1puenM?oc=5",
      "source": "ｄメニューニュース",
-     "published": "2026-12-28T01:05:00+09:00"
+     "published": "2026-12-29T15:55:00+09:00"
+    },
+    {
+     "title": "【解説】ホルムズ海峡に続き原油調達に懸念 サウジアラビアを攻撃するフーシ派の狙い（2026年12月28日掲載）",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVWVhdTAzWDc3THMwM3hEZHMzRThwNEd3Ty1PcjMwbWtuV0l3dENWQTJLcXBxQ0NIaDhpbTJWN0lEMGdfYm1TSjRBWHFySjBKSFRNWDNHRGVPdEh4X1BXZHAzNmFCUWtfX0ZPNlVhTGZxa1RKRXZ4N1FUVTB3YVowTDRqeS0?oc=5",
+     "source": "日テレNEWS NNN",
+     "published": "2026-12-29T14:00:00+09:00"
     }
    ]
   },
   {
    "key": "africa",
    "label": "アフリカ",
-   "count": 1,
+   "count": 0,
    "news": [
     {
-     "title": "クリスマス配給に2日連続で住民殺到、少なくとも39人死亡 ナイジェリア",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQYXppUHdUdWwzUmJZS0ZFT0F3NFV5MmJ6YVhEb2stM1pCdURTV29NcWpYOVc0bTBMTkc2SWxBU0hxaTRTQTBNelhFcXNJa0J5OVU3bU1oSUlMVms?oc=5",
-     "source": "Infoseek",
-     "published": "2026-12-28T06:08:00+09:00"
-    },
-    {
-     "title": "シリアのアブラハム合意への参加は程遠い、外相が言明",
-     "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPNDJQX3JJQ2hDTDJuVHlZNkVhV0xfVjNNUXJUZmhDamh2bVc1ZE1WLUpKd3I4YXJueGhUR3pKeUR5cXptVGJYMjRtamZQcXVVRndWcWd2WDlQa05jeE1OWDB2VWVFTFM5Uk1vek5tWm81cjBnYWY1S3FNRnlSQy14NG8zaFMyVWtNVlBhRW1iRGdOMTBOZmYyYi1QLTljaUMwaG9CYndPb3lTTUhBNVUxUmtpNnNxbXpqRDUyWUhrY2t6bU9Rb0lmUXc1UzlnUWpvMHJTYy1keGp3TUY0REJUZ1VNdGFuR1dNSkRlSnI4ZEdCb0tGdVNVNDJyVXBuZ1ZpektFMkJXbEJjN2JhY0hWX0hUQ1haa1pRbWFRVnFVd0FmNGFOcTF6aF9qSWVQbzBKYTlzVmJ2TXE4TklGYy1lcU83OHk1aHNLa0R2ZlVSc1lYV1hFbk1xT20xUU5HNS02dTUyaWFkZTFkMGhjaWRBTDN1OVlIM3c?oc=5",
+     "title": "サウジ外相とアラブ連盟事務総長、スーダンへのいかなる外国の介入も拒絶",
+     "link": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQcUZSMUZMUl9rV1lLYkhOOFZPQ2NIOHhPekJFZlh1azA1OXJaV2dYZ2NiclE1RXcweEsyV29wa1hvVjBKa3ZYYkd3NUFWdVdLZTZwS0lwUmZ0RkVLN1ZJdU9sRHdhdDJ6al9idVZaMk1iTHZlN01fOFR4N3BRRk5jUjZHek93SVhsQnI4eTR1bVpQYTByOFlvaUVYd2k3ZkJlbWRNR1NhOFZwZ0Utd1VXYktQWHhSaDRVUVFSRlV1Y0M1U2ZwMlpiVmlnQ2pYNjAxUkV6aE9rLURiLWh3UnVaZzNpSl9DMVJPTTVfSXpzWDRLMlVwb0VGd1ZTanZJejFFeTYyRDZiUjRxM1pJbF9UQ1RnRnpHZElRcXNpVWZ3aVhSYXAtSGdMbUVVaEtlZmNaRU5CM041QllmakViYVhsYW4wdW5pbUtieXlhLXdMbTlCRG5ybW9yaXg1YkFTV2lTU2JYOXJWYkZfZEtOOHRfWHRyNENNbFhmYW1wbTRJQlpSc3pUYUZfQzNrcDVCWG9kT1YtOHo4RUlLelg3Ym1yNGktV0UxemRjYzJ6NkVsQlYwa3d3WjFpSWJ6aEdOZDIxMkFoVk91QmppQjhZdFkycUV2bHVDdC1haC1EVWZyQzBtMExu?oc=5",
      "source": "アラブニュース",
-     "published": "2026-12-29T02:22:02+09:00"
+     "published": "2026-12-29T16:31:10+09:00"
     },
     {
-     "title": "キューバ外相 軍事攻撃受け「アメリカとの断交」表明 最新の国際ニュース【随時更新】",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTW1iTEE3dGQxUUZObjEzR25vM2dabE5kay05VDBQWlNZcHk1SEJwclUzaUk5NDRmVUx2RHJLbGswSzdzTDdqdFBjc00xXzZLanVsOUtwSGVBVC02cXczOVFqc0lSZTNDV2twOWgwNHNxVGMwbmJiVnU5Z2huV0RaTlFNcnZfQzd4UGFNS2lUTmpXOHdaeEdac0l1WmhVS2pOT1ctMTc0bGw3Q3EwWGo2c1VkZWI?oc=5",
-     "source": "ABEMA",
-     "published": "2026-12-29T00:30:34+09:00"
+     "title": "母「私も昔はモテたのよ」→疑う娘だったが……仰天の“当時の姿”が1508万再生 「何が起きたの!?」「美の化身だぁ」【海外】",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FVnlSbGRVX0JFTEU0Sm9SOG42RlNFT0dZNkxvUFVEdjUxMGs2Ry1fT3U1N0tDazlwOGJTV0ZEVUtJUE1zNHpEZ2g1WkFfLVEtU0o2OHlDcHl1RHN2ZDNncThkZU5Zc3lPb1FCT0dCR3l1cHJiSmhv?oc=5",
+     "source": "ニコニコニュース",
+     "published": "2026-12-29T15:00:32+09:00"
     },
     {
-     "title": "2027年2月6日の金環日食、「炎の輪」はどこで見える？",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wT0ZkZVBMeG5nMGRabGlYXzZEUUxjV2pVNUZtVVV6Nnc2MGNWUzB0UVNoTE9mWEdyaFQ3UWJPMmRtcTZvQzByTUtYbWVCSGp6WDhQU2VSaHlfMFdmdENnaWhlb2hWMUlIcUtqSndRWEtFcVFEWU1qcW55MVk2UQ?oc=5",
-     "source": "Star Walk",
-     "published": "2026-12-29T00:06:40+09:00"
+     "title": "「感染した2人に1人が死亡…」わずか7カ月で死者7,000人突破、猛威を振るう感染症を止められない“深刻な理由”",
+     "link": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxPbmhpaUZvSmg3b0lza1VkdWVPQ0ZCY29QRk1KYS1XdjZoN3hsdGV1clBwei0yR0FTWVNBSVJhNnFMbGFqOFU2MmtXTTNkZ3dkRUxyUmNhTlBzTk5UWGdiY2dPOUsxWC1EZG1TcDVSSVhzRjlyRE9vX1l0SFVVU0VjZDJkVmVkMkdYQjZoS0VFeDF4U0xib0E5YktLYUVtNmh0TFBiM2hQb24xUXpUNEs5X2pFUzlIZU1LYmZDNExoaU5TUW5rYkNYWFdvZE1KNkxRNFRTQl92Zy04NU9CMnVlTG9xUC1WVzR2bEx4aC1XOENvRHRDVlJIdm9uc0N1UUxzRW9wUC1McmpxQ2ZVczlFbEdDSVNhYmNzeWtOUk9QMUQtRXdUX05tVi0xY1Nxb3lBRWRlU0pfUjRqWExqZ0d5MXgxSjZZcVZ6eXlmZ1FrLXY2bGZtMGV2UE5vN3k4VXNwR0Y5Rl83OFgyTnRFV1luQW9zRnlPdjM3YkV2el9fY2hIcnMxNDl5TlFYMm4zdlE2dzdaZlBoSktTUElBSmxETjZDU0xSUjBscjBXVzUxeEllck9CYktpS3NtZzAxc3RFeEJmR3B0SFRkTjBJcUlyNkhjQm9nSWRnYkZQb0VldzhMeWtNX1NpZm9ibTY5OUFFdTREMlpFRGhWUC10UXkwNjlxbW9vNnljSzlERTZNeDdvdlpjXzJENmdibUxzQ1lTUVE3WHpkalF0eHQtMHlIT3RlZ1N2T3lQYzdWVmNxTWxBanM2ckUzUzZsX25kVGxCQWlYZUhYMkRLN1A1YVFkM1J1ZUM?oc=5",
+     "source": "MSN",
+     "published": "2026-12-29T13:52:14+09:00"
+    },
+    {
+     "title": "スタンダードチャータード、アジアのデジタルバンキング全面復旧",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NcEdURXVxSk05cXpKVGNOV2lmaGFfSXVza1Atem16SEtvWVRfY08zS0Vrel9xSF8ySUs4YUEyazZlcWI3ek9GVUY5VkhILWlLLW1vdHFUNEV6LThVLTJhd1lnQWc2M2dpVEdsOWhLS096ZS1nbktN?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-29T13:33:00+09:00"
     }
    ]
   },
   {
    "key": "china",
    "label": "中国・朝鮮半島・台湾",
-   "count": 19,
+   "count": 0,
    "news": [
     {
-     "title": "トランプが台湾を「中国の一部」と表現 米国内外から「外交上の過失」と批判",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05dWo5Uk85TGRhV1Ywb1NCYjc2c240Y0ZCQkZUZ3o5SjRJbVl2Xy1ybHo2VnlJSGFaZ0ZsTWtRMlpOUnFFOFVCZkdJTXNWTlpaRlY4aHc0WFpzS0ZYYXlfTjJMajZrMndqZXRzNzh3QUQ0ZGJ4ZWU1cjlkekpRVFE?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-29T10:00:00+09:00"
+     "title": "ジッダの「Paliko」で日本料理と韓国料理を堪能",
+     "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQY1JucXdRVUNNbm1PNU5KZWpGMEpaYmZHMkl4dnhsNmxOXzJlb0Y5VkNBN2wyQkRYZTZVOGdWWTlxcGJsWWhvd2NxMlVzN1pIeEwxMHp1aEhVRWxQSXBHZkstOWhvUjJWTE5ULXNOOGZhTkJGbVpLVmIta2JOOUp2MF8tSHQ2VXFrOFJBNDN1UVdvamxaVGlWT3FzSmhrbk80N3MwMnJUd2pTdDBWNmxXRXlnb3FETDlFYnN5VVdad0dOa3VtRFpJWUhJY0VKNXVzcE1ORFVsYUNsemJhWC1wbUkwSzBTSk9pbWVPRTFDaGN3RjlVdUZZOGZ2Zmk1UmFsMjljcFdZV1BJWW5oUENBcTR3MTVydDd5cU4zc2RLdC1md3NQQ2lN?oc=5",
+     "source": "アラブニュース",
+     "published": "2026-12-29T16:37:11+09:00"
     },
     {
-     "title": "｢今はすべて中国人のものになりました｣…中国移民を歓迎したイタリアの街に取り残された80歳女性の嘆き",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUUWdBZE1LWDhQbTFJU1VjNy1hQUYyS1FXbkIxS3dzb3Y4WjFoemNkUmJtWEpNd2ZtbXkxaDkwejNKMmdBMzREU0pRUTNqQVdWUzRWVw?oc=5",
-     "source": "PRESIDENT Online（プレジデントオンライン）",
-     "published": "2026-12-29T09:20:09+09:00"
+     "title": "雪上に巨大なヒツジの絵 中国黒竜江省",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PdVlJU1ZXNjlEdXB6V0hfcTFIYjhyc3lSa2lCc2lCTVhXa1RsZUNKMU9mV2dUeXhDUXFlRzdvWklUaW1WcnZJaTR0QjFKUGJDdXN2bzFObHF4SkVEeGpOQ1hpYkVZV29IUG02Rzl3?oc=5",
+     "source": "au Webポータル",
+     "published": "2026-12-29T16:33:55+09:00"
     },
     {
-     "title": "“お腹のタトゥー”もチラ見せ…韓国美人チアの温泉水着ショットに反響「どうしてこんなに美しい？」",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZmxwVWQxRHZGYjZ2QXdvU2d2VDNkWlBfZGhOaHpOdURucHZfVmRLR1ZvbjZfZTFCajZsSmV2RkhwaWpRSzdYQkJ4enhjM1dJWXBGT2lVQTBtb2tha0pBdnhpaUs4ZVVHcDYwUE9qNkFfak9ORUhoeUROdFVnUjdMRllCc0VOcEVBeFdr0gGQAUFVX3lxTE01YlZDUTNwWDhBaW9TOW1ubzJFM2VJZ1V3bkZoUkttdTVGUnlDMkNRcmhGNXBFcU03N2Nnd3BoYXBETjVtYTRjRlpEVDl1Ul9nTXBfZFVKZk04RzFZLWtCc0JTbFlWQXhHeXYtX2xBRzh2OGRVUWVCdzllOUFFdW15cGQ4Z3dzcWlnY1IxYkN3QQ?oc=5",
-     "source": "ｄメニューニュース",
-     "published": "2026-12-29T06:09:09+09:00"
+     "title": "山東省で初となる香港特区までの直通高速鉄道列車が運行開始",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PcndzdVNGVFhSajhwdXBLWGFOSWFQV1owYWVXZi10VHFxY1hpUlJLeTlCSFBkaGN5T3R6bkVWY1FadXpUMExGdlhiZzhDWjFGYjJub2tnMVpkUUdrdEJuTjdtT09XVlU?oc=5",
+     "source": "人民網日本語版",
+     "published": "2026-12-29T16:22:00+09:00"
     },
     {
-     "title": "韓国の次期大統領候補の韓東勲氏、チョ喜大大法院長への弾劾訴追「李在明大統領に下した司法判断に対する報復」",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zSGs2THA4U3VMQU1XMHVPWkxfckRPWElwVlJvX3RYVU9fVjdmS3YzUTBBWVpXV2hKRGh4M1U2d3FUMkZGU1JIZlUzVU12VnB5cmtFYzlGTnJtbDJPN2VOR2F3?oc=5",
-     "source": "読売新聞",
-     "published": "2026-12-29T01:18:00+09:00"
+     "title": "コーヒー香る中国吉林省延吉市、関連産業の拠点づくり推進",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83RVByMVJhVEVpNS1ERWZadHdCMWcxZlJYSkViMWNCSlQtamdIb2Rib1RPWTJQY1Zpc0tKelFwOWh1MXpYTkdSR2tDUHJGeUhjOFFIeVVfT1dGeVVad1ZpdENzUFNMLVJsZzZGRTJB?oc=5",
+     "source": "au Webポータル",
+     "published": "2026-12-29T16:16:31+09:00"
     }
    ]
   },
@@ -19724,28 +20257,28 @@
    "count": 0,
    "news": [
     {
-     "title": "李強総理、ベトナム首相と会談＝中国",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96WmVaWWg4dWlyMWRfN3hTNk9YaXI3ZW10THdSMnJEamR5M3dzbWYzaXlyMHRNc1RYTWROOEVzRmpHR2FhNzNxVDVraE9OeGZUemlTNHJWajJuSE5USnFfc2gwaDQ1b3phOENvTEdB?oc=5",
-     "source": "au Webポータル",
-     "published": "2026-12-29T12:06:28+09:00"
+     "title": "NTTデータ、インドの即時決済「UPI」を2027年春に国内で提供へ 訪日インド人が普段のアプリで支払い可能に",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JUGNXUFl4cTV3THVIeTRYVURuYm9JS0dYMEtxVTZpbFdnNWZ2MDVVUkR3OGgtWkdNTHMxX0poWS1FQ0xaZl9WQzBGa3ZEUUVzMlhYYnNn?oc=5",
+     "source": "LIGARE（リガーレ）",
+     "published": "2026-12-29T14:26:15+09:00"
     },
     {
-     "title": "【高評価】「紅あずまだけど インドネシア産 まあ... - 若山商店 芋きんつば」のクチコミ・評価 - きんきーんさん",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iUHBaQ285Qjg2eWVCMFdicEc1VExPaV9Bam5YZHJuNWJyZFBjZy14SjV2NEdNN3paR1hzNFVmTm5MVjViRlo3N0pzY3ZXQmM?oc=5",
-     "source": "もぐナビ",
-     "published": "2026-12-29T11:50:24+09:00"
+     "title": "ベトナム人迷惑行為と日本人なりすまし動画が議論に",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JcWRpU3FrSy1lQ3RNVW1YWE5JTUN3S0pqcE5INW5QU1Q1N3UydldSYmV5ZXd5Ylo4V3JUeENudGpsTmh0S2pRX0RORFVDUXEtcnpuQS1KOA?oc=5",
+     "source": "X",
+     "published": "2026-12-29T13:25:08+09:00"
     },
     {
-     "title": "B.LEAGUE初！2027年1月10日（日）フィリピン/マニラにて本格フィットネスレース『B.LEAGUE FITNESS CHALLENGE』開催決定！ ～バスケットボール同様4クォーター制の新感覚タイムアタックイベント～",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5STUtYXJWVnZ5bW56NThwal9kN0ZvVFB2NzRnVGNLNjItd05jcUhXbDBKN0sxa3J0ak9PNTlDV1d4c3hQWGFHTjlPRUM3emp0WHN6UWlfanBkTEZwdFJRY0lPVlAtQQ?oc=5",
-     "source": "www.bleague.jp",
-     "published": "2026-12-29T11:06:59+09:00"
+     "title": "透明でも光りもしないNothing「Phone (4c)」発表！メモリ高騰で初の控えめデザイン、インドで約4万1700円",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15MEEzdUpfNmdyeVF0T1k2S245ZWtQYVdhdlhFM0Y0LUZ6aGtaUkR6NmZVZnVSSktfZEoya3RKUUdwLWl3clhrSzFZUkR6RWEtTERrMjFfcGIyNzl4M1J1T0stNkJJS3k4cWJwNFJNakg2c25JakFOctIBfkFVX3lxTE02U295S2o4LXBoX2RTdkM1aDk4MTJyVGhDVGx1YXFwQVR4Ymh2TzVHa09rNTVybE9QTlRwSUZJcjBKQmJoN2hTUlBsZ2NYZlZPRzQtVW1raDRfcUg4SWFaNXlPOVJNb3M5UWMzRkpWdklLZDh5NDJLNGxoN1RHUQ?oc=5",
+     "source": "すまほん!!",
+     "published": "2026-12-29T13:14:21+09:00"
     },
     {
-     "title": "李強総理、ベトナム首相と会談",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OUWg3eW83NlNyRjRQcWRkNjFLWWlpbEdpbHh0b01pd2I3RGtkRmJFa2syTmtWaU1jdEdpVExZWHlEenBteGNNWEp0Vk5fZTliUEJVLU5tLTZQSXVnM3B3UjFYeUhrRUR6blRKaDdn?oc=5",
-     "source": "au Webポータル",
-     "published": "2026-12-29T10:40:11+09:00"
+     "title": "激ヤバ！ スクーターに自作の直列4気筒、ヘッド4つを溶接でつないだ「R1風」！ ベトナムのLe Dan作【魔改造バイク】",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjWU5KajlJMFJWR2RRWVl0em9Xcm51QnV5YjdoZ0I0LWZDRVEzMUhFMXBmTEpSR2FPUzFUdFlVc3l1a0xBNFJjYzNVQ2tFVXpGNlE?oc=5",
+     "source": "Webikeプラス",
+     "published": "2026-12-29T12:30:28+09:00"
     }
    ]
   }
